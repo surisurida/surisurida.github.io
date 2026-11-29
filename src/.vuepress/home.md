@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 11월 29일(일)에 나온 기사 71건 중 최근 5건입니다. [전체 보기](/news/ai/2026-11-29.md)
+2026년 11월 30일(월)에 나온 기사 28건 중 최근 5건입니다. [전체 보기](/news/ai/2026-11-30.md)
 
 ::: v-pre
 
-- [글로벌 숏드라마 시장 27조원 전망\.\.\.AI 제작 급증에도 실사 인기 여전](https://www.aitimes.com/news/articleView.html?idxno=217909)
-  <small>AI타임스 · 16:12</small>
-- [텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개\.\.\.처리량 최대 81% 증가](https://www.aitimes.com/news/articleView.html?idxno=217904)
-  <small>AI타임스 · 15:35</small>
-- [유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개](https://www.aitimes.com/news/articleView.html?idxno=217906)
-  <small>AI타임스 · 15:11</small>
-- [중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈\.\.\.역대 최대 5조 투자](https://www.aitimes.com/news/articleView.html?idxno=217907)
-  <small>AI타임스 · 15:02</small>
-- [머스크 "구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심"](https://www.aitimes.com/news/articleView.html?idxno=217903)
-  <small>AI타임스 · 14:48</small>
+- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
+  <small>The Verge · 06:43</small>
+- [\[리뷰\] 北 생성형 AI ‘지혜의 샘’ 공개…성능·정보 통제 ‘딜레마’](https://www.spnews.co.kr/news/articleView.html?idxno=113042)
+  <small>SPN 서울평양뉴스 · 06:36</small>
+- [AI 시대에 다시 생각하는 연대](https://www.labortoday.co.kr/news/articleView.html?idxno=237995)
+  <small>매일노동뉴스 · 06:30</small>
+- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+  <small>TechCrunch · 06:29</small>
+- [삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술](https://www.aitimes.com/news/articleView.html?idxno=217915)
+  <small>AI타임스 · 06:23</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 11월 29일(일)에 나온 기사 21건 중 최근 5건입니다. [전체 보기](/news/robot/2026-11-29.md)
+2026년 11월 30일(월)에 나온 기사 12건 중 최근 5건입니다. [전체 보기](/news/robot/2026-11-30.md)
 
 ::: v-pre
 
-- [삼성전자 첫 휴머노이드는 춤·덤블링 아닌 ‘일하는 로봇’…제조현장 투입한다](https://www.khan.co.kr/article/202611291500001)
-  <small>경향신문 · 15:00</small>
-- [韓 피지컬 AI 전략 뒤쳐져\.\.\."사람과 함께 일할 로봇에 투자해야"](https://www.chosun.com/economy/tech_it/2026/11/29/KMHDBUNWRFG6LIKBD5ZWJ6OZDQ/)
-  <small>조선일보 · 14:09</small>
-- ["빛으로 추진력 얻은 나노로봇이 뇌까지 약물 전달한다"](https://www.yna.co.kr/view/AKR20261129031600057)
-  <small>연합뉴스 · 13:54</small>
-- [中로봇 100m8초64, 긴장日 44개사, 독자AI 개발 총력전](https://www.asiatoday.co.kr/kn/view.php?key=20261129010011114)
-  <small>아시아투데이 · 13:28</small>
-- [삼성전자, 1월 첫 휴머노이드 로봇 공개 계획 — 로이터](https://kr.investing.com/news/company-news/article-2192298)
-  <small>Investing\.com 한국어 · 13:19</small>
+- [삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술](https://www.aitimes.com/news/articleView.html?idxno=217915)
+  <small>AI타임스 · 06:23</small>
+- [식판 나르고 거리 순찰까지\.\.\. 강남구 곳곳에 AI로봇 등장](https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1dkdkZ6RmFzRi1kUkROWS0xM3EwNGR0elhGNmVyOFpISEw2eHNwdlQ4b1lLZ3owTHNBTl9JdjZGemp1UTNuX0U1TWVVd2JRNmRLSFFDMWU1bjZ4M1UwdU5aQ1N3WlhpakV6ZlRWNURxV21lc3FxT0tIMUpUSW1WTEtNTjExb0pXcURNVEZB?oc=5)
+  <small>조선일보 · 06:06</small>
+- [‘젊은 로봇 공학자’ (97) 한국기계연구원 문예철 선임연구원](https://www.irobotnews.com/news/articleView.html?idxno=49859)
+  <small>로봇신문 · 02:45</small>
+- [美 MIT, 자체 센서·컴퓨터 탑재한 초소형 비행 로봇 개발](https://www.irobotnews.com/news/articleView.html?idxno=49830)
+  <small>로봇신문 · 01:25</small>
+- [中 센스타임, 270억개 매개변수 로봇 AI 모델 공개](https://www.irobotnews.com/news/articleView.html?idxno=49858)
+  <small>로봇신문 · 01:13</small>
 
 :::
