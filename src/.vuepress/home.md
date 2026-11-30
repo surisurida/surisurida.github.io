@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 11월 30일(월)에 나온 기사 114건 중 최근 5건입니다. [전체 보기](/news/ai/2026-11-30.md)
+2026년 11월 30일(월)에 나온 기사 162건 중 최근 5건입니다. [전체 보기](/news/ai/2026-11-30.md)
 
 ::: v-pre
 
-- [충남도, 기업 맞춤형 인공지능 전문인재 양성 본격화](https://www.jeonmae.co.kr/news/articleView.html?idxno=1317173)
-  <small>전국매일신문 · 11:39</small>
-- [쿠팡, AI 에이전트 자동접속 제한…사전 서면 승인 의무화](https://www.etnews.com/20261130000224)
-  <small>전자신문 · 11:37</small>
-- [담양군, 생성형 인공지능으로 규제혁신 역량 높인다](https://www.greened.kr/news/articleView.html?idxno=355902)
-  <small>녹색경제신문 · 11:37</small>
-- [차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습](https://www.aitimes.com/news/articleView.html?idxno=217921)
-  <small>AI타임스 · 11:33</small>
-- [해군 작전·해상 수색에 AI 도입 추진…네이버클라우드와 협력](https://news.kbs.co.kr/news/view.do?ncd=8725963)
-  <small>KBS 뉴스 · 11:32</small>
+- [인천시, '글로벌 AI 허브 유치' 공동선언식··· 대표자 20명 협력 선언](https://www.incheontoday.com/news/articleView.html?idxno=327055)
+  <small>인천투데이 · 16:44</small>
+- [화학사고 대응정보 AI로 찾는다…여수는 방재자원·대피정보 공유체계 구축](https://www.aitimes.com/news/articleView.html?idxno=217925)
+  <small>AI타임스 · 16:43</small>
+- [현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도\.\.\.방사성폐기물 관리에 투입](https://www.aitimes.com/news/articleView.html?idxno=217952)
+  <small>AI타임스 · 16:25</small>
+- [AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다](https://www.aitimes.com/news/articleView.html?idxno=217951)
+  <small>AI타임스 · 16:25</small>
+- [스마트 안경 직장 내 사용 제한 잇따라\.\.\.기밀 유출·몰래 촬영 문제](https://www.aitimes.com/news/articleView.html?idxno=217932)
+  <small>AI타임스 · 16:15</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 11월 30일(월)에 나온 기사 42건 중 최근 5건입니다. [전체 보기](/news/robot/2026-11-30.md)
+2026년 11월 30일(월)에 나온 기사 77건 중 최근 5건입니다. [전체 보기](/news/robot/2026-11-30.md)
 
 ::: v-pre
 
-- [일주일새 30% 뛰었는데 ‘연말랠리’ 이제 시작?\.\.\.로봇주 실적 관건은](https://www.hankyung.com/article/202611308433i)
-  <small>한국경제 · 11:28</small>
-- [현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 인도](https://www.autoview.co.kr/ko-kr/articles/102711)
-  <small>오토뷰 · 11:17</small>
-- ['플로팅 도킹' 활용한 단일공 로봇수술, 서혜부탈장에 적용할 수 있어](https://www.monews.co.kr/news/articleView.html?idxno=415920)
-  <small>메디칼업저버 · 11:11</small>
-- [엔젤로보틱스, 로봇 물리 지능 플랫폼 '포스' 출시](https://www.monews.co.kr/news/articleView.html?idxno=415917)
-  <small>메디칼업저버 · 11:09</small>
-- [삼성, 갤럭시 제조 기술로 로봇 양산 도전…내년 자체 공장서 실증](https://www.newspim.com/news/view/20261130000586)
-  <small>뉴스핌 · 11:06</small>
+- [현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도\.\.\.방사성폐기물 관리에 투입](https://www.aitimes.com/news/articleView.html?idxno=217952)
+  <small>AI타임스 · 16:25</small>
+- [진성준 국방위원장 “국방로봇, 유·무인 복합전투체계가 미래전의 총아 될 것”](https://www.munhwa.com/article/11635177)
+  <small>문화일보 · 16:20</small>
+- [엔젤로보틱스, 로봇 물리지능 플랫폼 ‘포스’ 정식 출시](https://www.bosa.co.kr/news/articleView.html?idxno=3017703)
+  <small>의학신문 · 15:52</small>
+- [로봇주 약진에 코스닥 시총 순위 변동…1·2위 격차 약 2조원(종합)](https://www.yna.co.kr/view/AKR20261130057851008)
+  <small>연합뉴스 · 15:45</small>
+- [삼성전자 공개 예정 휴머노이드, '정밀한 손동작' 구현에 초점](https://www.dongascience.com/ko/news/81141)
+  <small>DongA Science · 15:45</small>
 
 :::
