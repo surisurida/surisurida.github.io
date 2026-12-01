@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 1일(화)에 나온 기사 117건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-01.md)
+2026년 12월 2일(수)에 나온 기사 26건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-02.md)
 
 ::: v-pre
 
-- [크래프톤, 자체 AI 인프라에 5000억 쏜다\.\.\.데이터센터 자회사 설립](https://www.aitimes.com/news/articleView.html?idxno=217998)
-  <small>AI타임스 · 16:37</small>
-- ['슬로파간다', 옥스퍼드 올해의 단어 선정\.\.\."AI로 만든 저품질 선전물"](https://www.aitimes.com/news/articleView.html?idxno=217999)
-  <small>AI타임스 · 16:35</small>
-- [교보증권, 사내 인공지능 플랫폼 ‘AIDE’ 설치](https://news.google.com/rss/articles/CBMia0FVX3lxTE12aS1leWViMHZkOXE4T1ZzU2dwUUtiV21jaXRRb0EyR0g3QXYxX25qSnVZNkdwamVsV1owUjg5NVlrR3ViQ3ZiR05aZGhNV0pyb2IxMVhSRVRSVmFGLV9obUdtZXJVdDRZcVIw?oc=5)
-  <small>CNB뉴스 · 16:23</small>
-- [LG전자, 첫 이족보행 휴머노이드 로봇 완성\.\.\.CES 2027서 공개](https://www.aitimes.com/news/articleView.html?idxno=217992)
-  <small>AI타임스 · 16:19</small>
-- [BMW, AI·로보틱스로 자동차 부품 생산 혁신…란츠후트 공장, 유럽 최고 권위 생산혁신상 수상](https://www.aitimes.kr/news/articleView.html?idxno=42978)
-  <small>인공지능신문 · 16:14</small>
+- [중국 교육부, 중소학생 인공지능 소양 프레임워크 발표](https://www.cn-insight.kr/news/articleView.html?idxno=3501)
+  <small>www\.cn-insight\.kr · 06:36</small>
+- [SpaceX is planning to launch \$19 billion of chips into space every year](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
+  <small>TechCrunch · 06:31</small>
+- [Once worth over \$1B, bankrupt Character\.AI is poised to sell user data for \$10M to an anonymous bidder](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
+  <small>TechCrunch · 06:21</small>
+- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)
+  <small>The Verge · 06:07</small>
+- [\[인공지능 줌인\] 경쟁과 수익 압박 속에서도 'AI 안전'을 택한 앤트로픽과 오픈AI](http://www.wikileaks-kr.org/news/articleView.html?idxno=195551)
+  <small>위키리크스한국 · 06:02</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 1일(화)에 나온 기사 76건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-01.md)
+2026년 12월 2일(수)에 나온 기사 11건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-02.md)
 
 ::: v-pre
 
-- [LG전자, 첫 이족보행 휴머노이드 로봇 완성\.\.\.CES 2027서 공개](https://www.aitimes.com/news/articleView.html?idxno=217992)
-  <small>AI타임스 · 16:19</small>
-- [오늘의 로봇 기업 주식 시세(2026-12-01)](https://www.irobotnews.com/news/articleView.html?idxno=49887)
-  <small>로봇신문 · 15:46</small>
-- [포항시·경북도, 로봇기업 현장 간담회 개최… 4862억 원 전략 가동](https://www.straightnews.co.kr/news/articleView.html?idxno=316675)
-  <small>스트레이트뉴스 · 15:35</small>
-- [\[K-라이징스타\] 로봇업계 '인텔' 노리는 카본식스···최전방에서 피지컬AI 난제 푼다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GQkotN21CVnkyZmFZcXZFZ0ZVdkJmdzhCcHFWVlJGakRLaWtqLWNyZGVXMlBFS25vQjZmYWZnN1l3bFBDZ1NIdk9WN1lQcE1XWFhtRlhvbVcwdE1VX3VjUGVnUjk1Q1gx?oc=5)
-  <small>녹색경제신문 · 15:24</small>
-- [테슬라 옵티머스 어쩌나…중국, 휴머노이드 로봇·관절·AI 수출 통제](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5MmMzanZiTVQ0cmZfdUFmSWlRUFBHMmF0cEp4a0tYZUtqRTVwRDJuWWpjX1FJTWRaNkpKVlBqaE9SUC1kQmJwQVJlN3pfS0pGWkxQdVJ3?oc=5)
-  <small>지디넷코리아 · 15:12</small>
+- [중국, '4족 보행 로봇' 수출 통제 …글로벌 로봇 공급망 파장](https://news.google.com/rss/articles/CBMibEFVX3lxTE9taVJzUnpkVFFJZm1VVldsYzd6RUxkc1J5X2xmZHpKTEpMdllndzdpWk1mX2twWG1PSzRCR0gtbG93bFdENTVkTC1KLW95S1hxTTZrUEdoempwMXg2NGg2U2VoWUU2RGpjQS1kLQ?oc=5)
+  <small>로봇신문 · 05:35</small>
+- [中, 국가안보 이유로 특정 ‘보행 로봇’ 수출통제 도입… 12월 29일 발효](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkNEanY3YklGT0VuNEZNTDBxSTgwRV9DWk1HRlpGSGpGMlU0d3M3N19PcDRhYUF5b2w4THJPZ1E3eGVqcmhYSmNvR1JLaFN0V19nUXFPMGFWZV9ad0xGMklvWmZUUFBZb3NDSzRGMkhMa2xORkI2d09pVFU5ZHNfUThfY05DX0VP?oc=5)
+  <small>글로벌이코노믹 · 05:25</small>
+- [중국, 4족보행 로봇 수출 통제\.\.\.한국, 중국 대체 공급처로 부상하나](https://news.google.com/rss/articles/CBMibEFVX3lxTFBNWkprZkptLTl5eWppTWJPdmZCOXdmUnR5Q1BRbFQwa2MtSFpMTTdtYjcxbV9fOVVvSEFPMUt6VldtZEFCQVQ2ZFVaZ1dBOC0yMmE0Smg4VmFjU1RmTmxZMmluSWpHT3Q1SWRQLQ?oc=5)
+  <small>로봇신문 · 05:23</small>
+- [Top 10 robotics stories of November 2026](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/)
+  <small>The Robot Report · 04:59</small>
+- [Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/)
+  <small>The Robot Report · 02:08</small>
 
 :::
