@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 3일(목)에 나온 기사 43건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-03.md)
+2026년 12월 3일(목)에 나온 기사 126건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-03.md)
 
 ::: v-pre
 
-- [‘인공지능·로봇이 여는 고령자 돌봄시대’ 한국이 선도···‘특허 출원량 세계 최다](https://www.khan.co.kr/article/202612031131001)
-  <small>경향신문 · 11:31</small>
-- [엔비디아 젠슨 황, “AI 안전성과 기술 역량은 서로 강화하는 관계”…에이전트 배포 전 디지털 트윈 검증 강조](https://www.aitimes.kr/news/articleView.html?idxno=43013)
-  <small>인공지능신문 · 11:30</small>
-- [OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
-  <small>TechCrunch · 11:10</small>
-- [대형 AI가 소형 모델에 기억하는 법 가르친다…MIT·카네기멜런대, 새로운 로봇 기억 기술 ‘워크스페이스 모델’ 개발](https://www.aitimes.kr/news/articleView.html?idxno=43012)
-  <small>인공지능신문 · 11:05</small>
-- [젠슨 황, 엔비디아 칩 중국 유출 인정\.\.\.핵심 질문엔 '모르쇠'](https://www.aitimes.com/news/articleView.html?idxno=218050)
-  <small>AI타임스 · 10:56</small>
+- [오픈AI, 스페이스X '그록 빌드' 모델 공급 중단 철회\.\.\.새 계약 체결](https://www.aitimes.com/news/articleView.html?idxno=218054)
+  <small>AI타임스 · 16:49</small>
+- ["AI발 암호체계 위협에 양자내성암호 전환 가속 촉구"\.\.\.구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명](https://www.aitimes.kr/news/articleView.html?idxno=43024)
+  <small>인공지능신문 · 16:47</small>
+- [\[의학바이오게시판\] 의학한림원, AI 기반 의과학 연구혁신 정책포럼 개최 外](https://www.dongascience.com/ko/news/81242)
+  <small>DongA Science · 16:37</small>
+- [인공지능 시대, 사이버 보안 해법 찾는다](https://www.jigeumjeju.com/news/articleView.html?idxno=118754)
+  <small>지금제주 · 16:35</small>
+- [학습에 인공지능을 활용할 때, 학습자가 기술에 의존하게 되지 않도록 하려면 어떻게 해야 할까요?](https://www.vietnam.vn/ko/dung-ai-trong-hoc-tap-lam-sao-de-nguoi-hoc-khong-phu-thuoc-vao-cong-nghe)
+  <small>Vietnam\.vn · 16:30</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 3일(목)에 나온 기사 17건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-03.md)
+2026년 12월 3일(목)에 나온 기사 62건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-03.md)
 
 ::: v-pre
 
-- [대경대학교, 지역 특산물 AI 로봇·웰니스 로봇 ‘셀루아’…산학협력 결과물 첫선](https://www.incheonilbo.com/news/articleView.html?idxno=1338497)
-  <small>인천일보 · 11:24</small>
-- [로봇도 데이터가 경쟁력…정부, 10대 업종별 데이터팩토리 구축](https://www.electimes.com/news/articleView.html?idxno=375636)
-  <small>전기신문 · 10:46</small>
-- [정부·LG전자, 상생형 로봇 데이터팩토리 개소](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CREc1SHZpd3E1cXJhTXdTVl8wTVAtQzdITHRrZWZfdENFZlRIeGh2eG5ST1pkVHJFUWZTLVNNQUxGMTV0c2pTTUVXQkhDYndOVnZJeEhTUFhXRThWMFE?oc=5)
-  <small>YTN · 10:33</small>
-- [유유제약 제천공장, AI·로봇 도입으로 생산성 166\.5% 향상](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ReWRXa3l3bUVWaXpqZUppQU5KVGJkaEJoa0daVEFLcGJKTk5FZWZyWUJiQnBIU0doMDlHRVYwOHNWVHNHSEsxMFlaZUtienZxY01jdm94a0NoNU05dkxRUHppQUFIV2hnNnU1Ug?oc=5)
-  <small>약사공론 · 10:32</small>
-- [LG전자, 스타트업·대학과 로봇 학습데이터 6만시간 만든다](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWm81d3RwUjJsQnJ3QXhsYTM1cVVnakN6TW9Cb2FITUcteVpMcnU3Qm1oSWxpS0ZiWjVEaWNLVFVUeGRieHJOYl9WWUQ3QXJUWWdiNXpIZEVjdEdNNkJRVXlfb3dyR0psQzlpMDVGc2FFV1VuSWwta1FnWmF4QS1EczFIRl90UURRdHMxZGNRNA?oc=5)
-  <small>조선일보 · 10:18</small>
+- [원전 탄력운전·AI·로봇까지…한수원, 20대 핵심기술 선포](https://www.electimes.com/news/articleView.html?idxno=375679)
+  <small>전기신문 · 16:36</small>
+- [경제·산업계, AI로봇 공공보급 예산 확정 환영…"피지컬 AI 강국 도약"](https://www.m-i.kr/news/articleView.html?idxno=2026960)
+  <small>매일일보 · 16:27</small>
+- [(최홍규의 피지컬 AI)로봇이 사람 같아 보인다면 살펴봐야 할 것들](http://www.newstomato.com/ReadNews.aspx?no=1322827)
+  <small>뉴스토마토 · 16:08</small>
+- [현대모비스, CES 2027서 로봇 핵심부품 라인업 공개](https://www.thelec.kr/news/articleView.html?idxno=66322)
+  <small>디일렉 · 15:55</small>
+- [에스오에스랩, 美 4족 보행 로봇에 라이다 연동…무인 순찰시장 공략](https://www.hankyung.com/article/202612037752i)
+  <small>한국경제 · 15:45</small>
 
 :::
