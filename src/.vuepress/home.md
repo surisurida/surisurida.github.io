@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 3일(목)에 나온 기사 126건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-03.md)
+2026년 12월 4일(금)에 나온 기사 21건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-04.md)
 
 ::: v-pre
 
-- [오픈AI, 스페이스X '그록 빌드' 모델 공급 중단 철회\.\.\.새 계약 체결](https://www.aitimes.com/news/articleView.html?idxno=218054)
-  <small>AI타임스 · 16:49</small>
-- ["AI발 암호체계 위협에 양자내성암호 전환 가속 촉구"\.\.\.구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명](https://www.aitimes.kr/news/articleView.html?idxno=43024)
-  <small>인공지능신문 · 16:47</small>
-- [\[의학바이오게시판\] 의학한림원, AI 기반 의과학 연구혁신 정책포럼 개최 外](https://www.dongascience.com/ko/news/81242)
-  <small>DongA Science · 16:37</small>
-- [인공지능 시대, 사이버 보안 해법 찾는다](https://www.jigeumjeju.com/news/articleView.html?idxno=118754)
-  <small>지금제주 · 16:35</small>
-- [학습에 인공지능을 활용할 때, 학습자가 기술에 의존하게 되지 않도록 하려면 어떻게 해야 할까요?](https://www.vietnam.vn/ko/dung-ai-trong-hoc-tap-lam-sao-de-nguoi-hoc-khong-phu-thuoc-vao-cong-nghe)
-  <small>Vietnam\.vn · 16:30</small>
+- [Amazon tightens safety rules after AI toys teach kids about knives and sex](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
+  <small>Ars Technica · 06:38</small>
+- [오픈AI·앤트로픽 등 8개사 공동성명\.\.\."암호화 체계 신속 전환해야"](https://www.aitimes.com/news/articleView.html?idxno=218082)
+  <small>AI타임스 · 05:50</small>
+- [최태원 회장 장녀 최윤정, SK바이오팜 인공지능 총괄](https://dailymedi.com/news/news_view.php?wr_id=943279)
+  <small>데일리메디 · 05:50</small>
+- [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
+  <small>The Verge · 05:22</small>
+- [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
+  <small>TechCrunch · 04:59</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 3일(목)에 나온 기사 62건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-03.md)
+2026년 12월 4일(금)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-04.md)
 
 ::: v-pre
 
-- [원전 탄력운전·AI·로봇까지…한수원, 20대 핵심기술 선포](https://www.electimes.com/news/articleView.html?idxno=375679)
-  <small>전기신문 · 16:36</small>
-- [경제·산업계, AI로봇 공공보급 예산 확정 환영…"피지컬 AI 강국 도약"](https://www.m-i.kr/news/articleView.html?idxno=2026960)
-  <small>매일일보 · 16:27</small>
-- [(최홍규의 피지컬 AI)로봇이 사람 같아 보인다면 살펴봐야 할 것들](http://www.newstomato.com/ReadNews.aspx?no=1322827)
-  <small>뉴스토마토 · 16:08</small>
-- [현대모비스, CES 2027서 로봇 핵심부품 라인업 공개](https://www.thelec.kr/news/articleView.html?idxno=66322)
-  <small>디일렉 · 15:55</small>
-- [에스오에스랩, 美 4족 보행 로봇에 라이다 연동…무인 순찰시장 공략](https://www.hankyung.com/article/202612037752i)
-  <small>한국경제 · 15:45</small>
+- [e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)
+  <small>The Robot Report · 05:12</small>
+- [AI가 정맥 찾고 로봇이 콕 찌른다\.\.\.채혈 자동화 기술 개발](https://www.ytn.co.kr/_cs/_ln_0105_202612040228044394_005.html)
+  <small>YTN · 02:28</small>
+- [로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워](https://www.hani.co.kr/arti/economy/marketing/1290435.html)
+  <small>한겨레 · 00:55</small>
+- [서큘러스, 쿠다 종속 벗어난 심투리얼 솔루션 ‘아크심’ 개발](https://www.irobotnews.com/news/articleView.html?idxno=49941)
+  <small>로봇신문 · 00:37</small>
+- [책 읽어주는 AI 독서 로봇](https://www.chosun.com/economy/economy_general/2026/12/04/WUB4232JCZCLZIJZFV33VJMZ5M/)
+  <small>조선일보 · 00:32</small>
 
 :::
