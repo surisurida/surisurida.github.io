@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 4일(금)에 나온 기사 21건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-04.md)
+2026년 12월 4일(금)에 나온 기사 98건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-04.md)
 
 ::: v-pre
 
-- [Amazon tightens safety rules after AI toys teach kids about knives and sex](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
-  <small>Ars Technica · 06:38</small>
-- [오픈AI·앤트로픽 등 8개사 공동성명\.\.\."암호화 체계 신속 전환해야"](https://www.aitimes.com/news/articleView.html?idxno=218082)
-  <small>AI타임스 · 05:50</small>
-- [최태원 회장 장녀 최윤정, SK바이오팜 인공지능 총괄](https://dailymedi.com/news/news_view.php?wr_id=943279)
-  <small>데일리메디 · 05:50</small>
-- [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
-  <small>The Verge · 05:22</small>
-- [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
-  <small>TechCrunch · 04:59</small>
+- [해남 400MW 태양광 발전소에 AI 도입…부지 확보 10년 만에 1500억원 구축 계약](https://www.aitimes.com/news/articleView.html?idxno=218096)
+  <small>AI타임스 · 11:38</small>
+- [“AI 한계도 위험성도 알고 쓰자”…‘초중고 AI 활용 안내서’ 연내 배포](https://www.hani.co.kr/arti/society/schooling/1290536.html)
+  <small>한겨레 · 11:35</small>
+- [열 받으면 '지문' 드러나는 특수 소재…AI도 속인다](https://www.dongascience.com/ko/news/81251)
+  <small>DongA Science · 11:34</small>
+- [리얼월드, AWS '가장 야심찬 고객' 5곳에 선정…피지컬 AI 기업 유일](https://www.aitimes.com/news/articleView.html?idxno=218095)
+  <small>AI타임스 · 11:31</small>
+- ["AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개](https://www.aitimes.kr/news/articleView.html?idxno=43044)
+  <small>인공지능신문 · 11:30</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 4일(금)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-04.md)
+2026년 12월 4일(금)에 나온 기사 19건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-04.md)
 
 ::: v-pre
 
-- [e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)
-  <small>The Robot Report · 05:12</small>
-- [AI가 정맥 찾고 로봇이 콕 찌른다\.\.\.채혈 자동화 기술 개발](https://www.ytn.co.kr/_cs/_ln_0105_202612040228044394_005.html)
-  <small>YTN · 02:28</small>
-- [로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워](https://www.hani.co.kr/arti/economy/marketing/1290435.html)
-  <small>한겨레 · 00:55</small>
-- [서큘러스, 쿠다 종속 벗어난 심투리얼 솔루션 ‘아크심’ 개발](https://www.irobotnews.com/news/articleView.html?idxno=49941)
-  <small>로봇신문 · 00:37</small>
-- [책 읽어주는 AI 독서 로봇](https://www.chosun.com/economy/economy_general/2026/12/04/WUB4232JCZCLZIJZFV33VJMZ5M/)
-  <small>조선일보 · 00:32</small>
+- [로봇신문, ‘2026 올해의 대한민국 로봇기업’ 38개사 발표](https://www.irobotnews.com/news/articleView.html?idxno=49942)
+  <small>로봇신문 · 10:41</small>
+- [산업부·LG전자, ‘상생형 로봇 데이터팩토리’ 개소… 전주기 로봇데이터 전략 가동](https://www.mtnews.net/news/articleView.html?idxno=26745)
+  <small>기계신문 · 10:38</small>
+- [현대차 美딜러십에 뜬 로봇개 '스팟'…자동차 판매망 타고 '로봇 유통' 신호탄?](https://www.theguru.co.kr/news/article.html?no=110616)
+  <small>더구루 · 09:54</small>
+- [스카이오토넷, AI 전술로봇·요격드론 개발 추진…첨단 방산시장 공략](https://www.etnews.com/20261204000055)
+  <small>전자신문 · 09:41</small>
+- [사람 대신 로봇이 채혈\.\.\. 의료진 인력난 해소될까? \[자막뉴스\]](https://www.ytn.co.kr/_ln/0134_202612040759305378)
+  <small>YTN · 07:59</small>
 
 :::
