@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 4일(금)에 나온 기사 98건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-04.md)
+2026년 12월 4일(금)에 나온 기사 160건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-04.md)
 
 ::: v-pre
 
-- [해남 400MW 태양광 발전소에 AI 도입…부지 확보 10년 만에 1500억원 구축 계약](https://www.aitimes.com/news/articleView.html?idxno=218096)
-  <small>AI타임스 · 11:38</small>
-- [“AI 한계도 위험성도 알고 쓰자”…‘초중고 AI 활용 안내서’ 연내 배포](https://www.hani.co.kr/arti/society/schooling/1290536.html)
-  <small>한겨레 · 11:35</small>
-- [열 받으면 '지문' 드러나는 특수 소재…AI도 속인다](https://www.dongascience.com/ko/news/81251)
-  <small>DongA Science · 11:34</small>
-- [리얼월드, AWS '가장 야심찬 고객' 5곳에 선정…피지컬 AI 기업 유일](https://www.aitimes.com/news/articleView.html?idxno=218095)
-  <small>AI타임스 · 11:31</small>
-- ["AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개](https://www.aitimes.kr/news/articleView.html?idxno=43044)
-  <small>인공지능신문 · 11:30</small>
+- [창업진흥원 "창업지원·내부행정에 AI서비스 도입"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CUXNWLTFvNTZxNGFUWGtIbWhGc3lHQWFxUXdvNGlMZ2Ffd2p4MlNaekM3aUNncU5DNnFfWWlpS2o3Qzd5VGtOdU5rUWhFWG1sRWozOEl3M0I4aWxXeFU3Y9IBeEFVX3lxTE9hV0dOM2psYlNSMXdlNE4xeEJtcDhER2N1eG5lTGxUYy11VGFlZ01ZQ2RLT3hsdHZBYnlpRWNwTjBETmlOX2JUZzZxTmVBU2lZUlhWMllhQW9jRE0xZUNQZmZPdWZQNGpSWFpISk9pMUxnZjFXSEZKaw?oc=5)
+  <small>뉴시스 · 16:38</small>
+- ['AI 서비스도 앱스토어처럼'…AI 에이전트 장터 열렸다](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zZGZLSGg4bVlKYXhEN09XQmoya1RISFJvYTVCbGU3bWRQNDdxR0x4cmRxQmRHN3VzZ2NxQ3QtdDNjUVFBbl9vTHNpSC01bG5LTWtQVjhGeDQzTzVQLVFtYjFXSldfRThqbEFSbQ?oc=5)
+  <small>대한민국 정책브리핑 · 16:35</small>
+- [미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개\.\.\.피지컬 AI로 영역 확대](https://www.aitimes.com/news/articleView.html?idxno=218113)
+  <small>AI타임스 · 16:20</small>
+- [AI가 야생동물을 찾아내는 시대](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oZmVSVmRJUlFGUVRYZzJYeVNsbGxTcTdDQm4wUm5pZmtnUXZSczZlcjg2WXJsdl9XUGVsbHpBcnpTQTJtMEpuR1E0cU4zMkd0cDJ2Q2RZZVplX2xzVHc?oc=5)
+  <small>기후에너지데이터뱅크 · 16:10</small>
+- [앤트로픽 "삶의 만족도, AI 사용량 아닌 사용 목적과 관련"](https://www.aitimes.com/news/articleView.html?idxno=218111)
+  <small>AI타임스 · 16:10</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 4일(금)에 나온 기사 19건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-04.md)
+2026년 12월 4일(금)에 나온 기사 29건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-04.md)
 
 ::: v-pre
 
-- [로봇신문, ‘2026 올해의 대한민국 로봇기업’ 38개사 발표](https://www.irobotnews.com/news/articleView.html?idxno=49942)
-  <small>로봇신문 · 10:41</small>
-- [산업부·LG전자, ‘상생형 로봇 데이터팩토리’ 개소… 전주기 로봇데이터 전략 가동](https://www.mtnews.net/news/articleView.html?idxno=26745)
-  <small>기계신문 · 10:38</small>
-- [현대차 美딜러십에 뜬 로봇개 '스팟'…자동차 판매망 타고 '로봇 유통' 신호탄?](https://www.theguru.co.kr/news/article.html?no=110616)
-  <small>더구루 · 09:54</small>
-- [스카이오토넷, AI 전술로봇·요격드론 개발 추진…첨단 방산시장 공략](https://www.etnews.com/20261204000055)
-  <small>전자신문 · 09:41</small>
-- [사람 대신 로봇이 채혈\.\.\. 의료진 인력난 해소될까? \[자막뉴스\]](https://www.ytn.co.kr/_ln/0134_202612040759305378)
-  <small>YTN · 07:59</small>
+- [AI \: 중국, 인간과 로봇 '유대 관계' 규제 나선다](https://www.bbc.com/korean/articles/c6z9dvvk7ejxo)
+  <small>BBC · 15:56</small>
+- [美 센서리 로보틱스-투룰 로보틱스, 울타리 없는 로봇 가공 안전성 제공](https://www.irobotnews.com/news/articleView.html?idxno=49953)
+  <small>로봇신문 · 15:24</small>
+- [중국, 인간과 로봇의 정서적 관계까지 규제 추진](https://www.aitimes.com/news/articleView.html?idxno=218119)
+  <small>AI타임스 · 15:21</small>
+- [테슬라 전기차는 이제 끝?…머스크, “앞으로 매출 80%는 로봇” \[현장영상\]](https://news.kbs.co.kr/news/view.do?ncd=8730373)
+  <small>KBS 뉴스 · 15:21</small>
+- ["절 따라오세요" 로봇 말에… 5명 중 3명, 불길에도 비상구 외면했다](https://www.chosun.com/economy/science/2026/12/04/DOS5NUT745GDLI2IUABMFHXSGM/)
+  <small>조선일보 · 15:06</small>
 
 :::
