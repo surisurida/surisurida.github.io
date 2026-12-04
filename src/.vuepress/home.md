@@ -2,38 +2,32 @@
 
 ## AI 뉴스
 
-2026년 12월 4일(금)에 나온 기사 160건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-04.md)
+2026년 12월 5일(토)에 나온 기사 6건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-05.md)
 
 ::: v-pre
 
-- [창업진흥원 "창업지원·내부행정에 AI서비스 도입"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CUXNWLTFvNTZxNGFUWGtIbWhGc3lHQWFxUXdvNGlMZ2Ffd2p4MlNaekM3aUNncU5DNnFfWWlpS2o3Qzd5VGtOdU5rUWhFWG1sRWozOEl3M0I4aWxXeFU3Y9IBeEFVX3lxTE9hV0dOM2psYlNSMXdlNE4xeEJtcDhER2N1eG5lTGxUYy11VGFlZ01ZQ2RLT3hsdHZBYnlpRWNwTjBETmlOX2JUZzZxTmVBU2lZUlhWMllhQW9jRE0xZUNQZmZPdWZQNGpSWFpISk9pMUxnZjFXSEZKaw?oc=5)
-  <small>뉴시스 · 16:38</small>
-- ['AI 서비스도 앱스토어처럼'…AI 에이전트 장터 열렸다](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zZGZLSGg4bVlKYXhEN09XQmoya1RISFJvYTVCbGU3bWRQNDdxR0x4cmRxQmRHN3VzZ2NxQ3QtdDNjUVFBbl9vTHNpSC01bG5LTWtQVjhGeDQzTzVQLVFtYjFXSldfRThqbEFSbQ?oc=5)
-  <small>대한민국 정책브리핑 · 16:35</small>
-- [미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개\.\.\.피지컬 AI로 영역 확대](https://www.aitimes.com/news/articleView.html?idxno=218113)
-  <small>AI타임스 · 16:20</small>
-- [AI가 야생동물을 찾아내는 시대](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oZmVSVmRJUlFGUVRYZzJYeVNsbGxTcTdDQm4wUm5pZmtnUXZSczZlcjg2WXJsdl9XUGVsbHpBcnpTQTJtMEpuR1E0cU4zMkd0cDJ2Q2RZZVplX2xzVHc?oc=5)
-  <small>기후에너지데이터뱅크 · 16:10</small>
-- [앤트로픽 "삶의 만족도, AI 사용량 아닌 사용 목적과 관련"](https://www.aitimes.com/news/articleView.html?idxno=218111)
-  <small>AI타임스 · 16:10</small>
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
+  <small>TechCrunch · 06:02</small>
+- [Robo-soldier startup imploding after co-founder firing, missed payrolls](https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/)
+  <small>Ars Technica · 05:37</small>
+- [Ars Live\: How to make sure AI benefits society](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/)
+  <small>Ars Technica · 04:48</small>
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
+  <small>TechCrunch · 03:52</small>
+- [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
+  <small>The Verge · 03:45</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 4일(금)에 나온 기사 29건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-04.md)
+2026년 12월 5일(토)에 나온 기사 2건 중 최근 2건입니다. [전체 보기](/news/robot/2026-12-05.md)
 
 ::: v-pre
 
-- [AI \: 중국, 인간과 로봇 '유대 관계' 규제 나선다](https://www.bbc.com/korean/articles/c6z9dvvk7ejxo)
-  <small>BBC · 15:56</small>
-- [美 센서리 로보틱스-투룰 로보틱스, 울타리 없는 로봇 가공 안전성 제공](https://www.irobotnews.com/news/articleView.html?idxno=49953)
-  <small>로봇신문 · 15:24</small>
-- [중국, 인간과 로봇의 정서적 관계까지 규제 추진](https://www.aitimes.com/news/articleView.html?idxno=218119)
-  <small>AI타임스 · 15:21</small>
-- [테슬라 전기차는 이제 끝?…머스크, “앞으로 매출 80%는 로봇” \[현장영상\]](https://news.kbs.co.kr/news/view.do?ncd=8730373)
-  <small>KBS 뉴스 · 15:21</small>
-- ["절 따라오세요" 로봇 말에… 5명 중 3명, 불길에도 비상구 외면했다](https://www.chosun.com/economy/science/2026/12/04/DOS5NUT745GDLI2IUABMFHXSGM/)
-  <small>조선일보 · 15:06</small>
+- [Inbolt 3D vision runs on Universal Robots’ Gen 7 controller](https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/)
+  <small>The Robot Report · 04:25</small>
+- [Video Friday\: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)
+  <small>IEEE Spectrum · 02:00</small>
 
 :::
