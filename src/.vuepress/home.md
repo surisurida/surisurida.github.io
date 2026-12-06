@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 6일(일)에 나온 기사 16건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-06.md)
+2026년 12월 6일(일)에 나온 기사 32건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-06.md)
 
 ::: v-pre
 
-- ["AI, 실제 암 검진에서 확인된 신장암 모두 찾아냈다"…케임브리지대, 의료 AI 임상 활용 가능성 확대](https://www.aitimes.kr/news/articleView.html?idxno=43058)
-  <small>인공지능신문 · 11:36</small>
-- [농진청, 농업 피지컬 AI·스마트팜·바이오소재 개발에 속도…2027년 연구개발 428억원 지원 공모](https://www.aitimes.kr/news/articleView.html?idxno=43051)
-  <small>인공지능신문 · 11:00</small>
-- [\[AI 이슈\] "양자컴퓨터만이 위협은 아니었다"…AI, 인터넷 암호기술의 수학적 취약점 찾아냈다](https://www.aitimes.kr/news/articleView.html?idxno=43057)
-  <small>인공지능신문 · 09:55</small>
-- [경남교육청, 인공지능(AI) 시대 경남형 학력 향상 방안 모색](https://www.knnews.co.kr/news/articleView.php?idxno=1556712)
-  <small>경남신문 · 09:23</small>
-- [내년 3월 새학기 대학생 AI 구독료, 정부·대학이 낸다](https://www.hani.co.kr/arti/society/schooling/1290684.html)
-  <small>한겨레 · 09:00</small>
+- [인공지능 시대의 새로운 복리, 피드백](https://www.jejunews.com/news/articleView.html?idxno=2229240)
+  <small>제주일보 · 16:15</small>
+- [중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매](https://www.aitimes.com/news/articleView.html?idxno=218154)
+  <small>AI타임스 · 16:14</small>
+- [영국 MI6 국장 "AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야"](https://www.aitimes.com/news/articleView.html?idxno=218148)
+  <small>AI타임스 · 16:07</small>
+- [유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용](https://www.aitimes.com/news/articleView.html?idxno=218161)
+  <small>AI타임스 · 16:00</small>
+- [대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다](https://nuriilbo.com/news/article.html?no=956127)
+  <small>누리일보 · 15:51</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 6일(일)에 나온 기사 7건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-06.md)
+2026년 12월 6일(일)에 나온 기사 12건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-06.md)
 
 ::: v-pre
 
+- [\[봇규의 헬로BOT\] AI, 로봇이 보내는 ‘이상 신호’ 찾았다\.\.\.그래서 어디가 고장 났는데?](https://www.hellot.net/news/article.html?no=116939)
+  <small>헬로티 · 15:32</small>
+- [실적 눈높이 또 올라간 로봇주\.\.\.에스피지 영업익 전망 20%↑](https://www.hankyung.com/article/202612062091i)
+  <small>한국경제 · 14:32</small>
+- [‘10분에 1대’ 찍어내는 로봇, ‘1대 30’ 관제 택시… 오세훈이 선전에서 본 미래](https://m.dnews.co.kr/m_home/view.jsp?idxno=202612051814585120098)
+  <small>대한경제 · 12:00</small>
 - [로봇이 일상이 된 중국\.\.\.드론 배송에 자율주행까지](https://www.ytn.co.kr/_ln/0115_202612061129053615)
   <small>YTN · 11:29</small>
 - ["쓸모없어도 좋아"\.\.\.날 위로하는 '반려 로봇'](https://www.ytn.co.kr/_ln/0105_202612061123390973)
   <small>YTN · 11:23</small>
-- [\[르포\] 로봇이 일상 스며든 中선전…공원에선 드론 배달](https://www.koreancenter.or.kr/news/articleView.html?idxno=1450130)
-  <small>연합뉴스 한민족센터 · 11:15</small>
-- [서울시, 국비 9억 투입 AI 제설로봇 개발](https://www.ddmissue.com/news_view.jsp?news_cd=15546)
-  <small>동대문 이슈 · 10:12</small>
-- [현실로 나온 '피지컬 AI'\.\.\.성남에 로봇 실증·인증 거점 구축](https://www.ytn.co.kr/_ln/0115_202612060836270353)
-  <small>YTN · 08:36</small>
 
 :::
