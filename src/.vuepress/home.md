@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 7일(월)에 나온 기사 25건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-07.md)
+2026년 12월 7일(월)에 나온 기사 74건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-07.md)
 
 ::: v-pre
 
-- [비드래프트, 모델 재학습 없이 한국어 평가 점수 4\~6배 높여](https://www.aitimes.com/news/articleView.html?idxno=218174)
-  <small>AI타임스 · 11:31</small>
-- [글로벌 제약사들 루닛 인공지능 이용한다\.\.\.타깃치료제 속도](https://medicaltimes.com/Users/News/NewsView.html?ID=1169777)
-  <small>메디칼타임즈 · 11:05</small>
-- [\[부의 대전환 ②\] 인공지능은 왜 새로운 부의 제국을 만드는가](https://www.giprism.com/news/articleView.html?idxno=13195)
-  <small>시사프리즘 · 10:25</small>
-- [클라우데라, “2027년은 기업용 AI 성과 증명의 해”…비용 최적화·인간 전문성·AI 주권 부상](https://www.aitimes.kr/news/articleView.html?idxno=43066)
-  <small>인공지능신문 · 10:17</small>
-- [진화하는 딥페이크 잡는다…딥브레인AI, 국제공인시험서 합성 얼굴 판별 정확도 96% 달성](https://www.aitimes.kr/news/articleView.html?idxno=43065)
-  <small>인공지능신문 · 10:02</small>
+- [경북농업기술원, 대한민국 인공지능 혁신대상 수상](https://www.imaeil.com/page/view/2026120715462849680)
+  <small>매일신문 · 16:26</small>
+- [깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4\.13달러](https://www.aitimes.com/news/articleView.html?idxno=218190)
+  <small>AI타임스 · 16:20</small>
+- [서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑](https://www.aitimes.com/news/articleView.html?idxno=218159)
+  <small>AI타임스 · 16:16</small>
+- [인천대, 2027년 인공지능대학 출범…AI 중심 학제로 개편](https://www.joongboo.com/news/articleView.html?idxno=363744676)
+  <small>중부일보 · 16:11</small>
+- [애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까](https://www.aitimes.com/news/articleView.html?idxno=218181)
+  <small>AI타임스 · 16:09</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 7일(월)에 나온 기사 14건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-07.md)
+2026년 12월 7일(월)에 나온 기사 32건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-07.md)
 
 ::: v-pre
 
-- [애자일 엑스 로보틱스, 연구용 이동로봇 플랫폼 ‘리모 울트라’ 공개](https://www.irobotnews.com/news/articleView.html?idxno=49980)
-  <small>로봇신문 · 11:02</small>
-- [AI 거점 실리콘밸리 건너편, 美 로봇 거점 ‘로봇 로우’ 뜬다](https://www.chosun.com/economy/tech_it/2026/12/07/4P6SR5EIYVHUROMDKMXVUQVUV4/)
-  <small>조선일보 · 10:56</small>
-- [아이엘, 캐나다 로봇기업과 조선소용 AI 용접로봇 공동개발 추진](https://www.hankyung.com/article/202612073635i)
-  <small>한국경제 · 10:50</small>
-- [대동, 로봇·드론 앞세워 과수농업 시장 공략 본격화](https://www.irobotnews.com/news/articleView.html?idxno=49975)
-  <small>로봇신문 · 10:37</small>
-- [“휴머노이드 로봇 특허전쟁, 중국이 일본 추월했다”\.\.\. 중국 2024년 출원 423건 폭증, 한국은 삼성·현대차 주도](http://www.e-patentnews.com/16075)
-  <small>특허뉴스 · 10:18</small>
+- [서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑](https://www.aitimes.com/news/articleView.html?idxno=218159)
+  <small>AI타임스 · 16:16</small>
+- [사람 이어 뽀삐 자리도 위협\.\.\.주문 폭주 중인 로봇 \[자막뉴스\]](https://www.ytn.co.kr/_ln/0134_202612071547308023)
+  <small>YTN · 15:47</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-07)](https://www.irobotnews.com/news/articleView.html?idxno=49984)
+  <small>로봇신문 · 15:37</small>
+- [기계硏, AI 기반 채혈 로봇 핵심기술 개발](https://www.snmnews.com/news/articleView.html?idxno=578403)
+  <small>철강금속신문 · 15:15</small>
+- [인천TP, 제12대 이희정 원장 취임… 7일 임기 시작](https://www.irobotnews.com/news/articleView.html?idxno=49983)
+  <small>로봇신문 · 14:45</small>
 
 :::
