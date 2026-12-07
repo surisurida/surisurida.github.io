@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 7일(월)에 나온 기사 11건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-07.md)
+2026년 12월 7일(월)에 나온 기사 25건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-07.md)
 
 ::: v-pre
 
-- [Vibe-coding startup Anything shuts down its AI app builder a year after reaching \$100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
-  <small>TechCrunch · 06:42</small>
-- [\[전문가 칼럼\] 인공지능 시대, 시험제도부터 바꿔라](https://www.dginclusion.com/news/1488)
-  <small>디지털포용뉴스 · 06:29</small>
-- [“대한민국 최고의 인공지능 보안인재를 가린다” 2026 인공지능 해킹방어대회(ACDC) 시상식 개최](https://www.nnewss.com/news/articleView.html?idxno=9478)
-  <small>뉴뉴스 · 06:09</small>
-- [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
-  <small>TechCrunch · 06:03</small>
-- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
-  <small>TechCrunch · 05:29</small>
+- [비드래프트, 모델 재학습 없이 한국어 평가 점수 4\~6배 높여](https://www.aitimes.com/news/articleView.html?idxno=218174)
+  <small>AI타임스 · 11:31</small>
+- [글로벌 제약사들 루닛 인공지능 이용한다\.\.\.타깃치료제 속도](https://medicaltimes.com/Users/News/NewsView.html?ID=1169777)
+  <small>메디칼타임즈 · 11:05</small>
+- [\[부의 대전환 ②\] 인공지능은 왜 새로운 부의 제국을 만드는가](https://www.giprism.com/news/articleView.html?idxno=13195)
+  <small>시사프리즘 · 10:25</small>
+- [클라우데라, “2027년은 기업용 AI 성과 증명의 해”…비용 최적화·인간 전문성·AI 주권 부상](https://www.aitimes.kr/news/articleView.html?idxno=43066)
+  <small>인공지능신문 · 10:17</small>
+- [진화하는 딥페이크 잡는다…딥브레인AI, 국제공인시험서 합성 얼굴 판별 정확도 96% 달성](https://www.aitimes.kr/news/articleView.html?idxno=43065)
+  <small>인공지능신문 · 10:02</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 7일(월)에 나온 기사 7건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-07.md)
+2026년 12월 7일(월)에 나온 기사 14건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-07.md)
 
 ::: v-pre
 
-- [\[Books\] 로봇 시리즈 세트 전 5권](https://www.irobotnews.com/news/articleView.html?idxno=49973)
-  <small>로봇신문 · 02:18</small>
-- [금주의 로봇 캘린더(2026\. 12\. 7\~ 12\. 13)](https://www.irobotnews.com/news/articleView.html?idxno=49972)
-  <small>로봇신문 · 01:51</small>
-- [서울시, 중국 선전 로봇·자율주행·드론 산업 벤치마킹…수서 피지컬 AI 산업 거점 육성](https://www.irobotnews.com/news/articleView.html?idxno=49971)
-  <small>로봇신문 · 01:45</small>
-- [이콘시스템즈, 휴머노이드 로봇용 고성능 엣지 AI 컴퓨팅 플랫폼 공개](https://www.irobotnews.com/news/articleView.html?idxno=49970)
-  <small>로봇신문 · 01:23</small>
-- [美 엑스텐드, 로봇·센서·AI 통합 운영 플랫폼 ‘XOS 커맨드’ 출시](https://www.irobotnews.com/news/articleView.html?idxno=49969)
-  <small>로봇신문 · 01:19</small>
+- [애자일 엑스 로보틱스, 연구용 이동로봇 플랫폼 ‘리모 울트라’ 공개](https://www.irobotnews.com/news/articleView.html?idxno=49980)
+  <small>로봇신문 · 11:02</small>
+- [AI 거점 실리콘밸리 건너편, 美 로봇 거점 ‘로봇 로우’ 뜬다](https://www.chosun.com/economy/tech_it/2026/12/07/4P6SR5EIYVHUROMDKMXVUQVUV4/)
+  <small>조선일보 · 10:56</small>
+- [아이엘, 캐나다 로봇기업과 조선소용 AI 용접로봇 공동개발 추진](https://www.hankyung.com/article/202612073635i)
+  <small>한국경제 · 10:50</small>
+- [대동, 로봇·드론 앞세워 과수농업 시장 공략 본격화](https://www.irobotnews.com/news/articleView.html?idxno=49975)
+  <small>로봇신문 · 10:37</small>
+- [“휴머노이드 로봇 특허전쟁, 중국이 일본 추월했다”\.\.\. 중국 2024년 출원 423건 폭증, 한국은 삼성·현대차 주도](http://www.e-patentnews.com/16075)
+  <small>특허뉴스 · 10:18</small>
 
 :::
