@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 8일(화)에 나온 기사 93건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-08.md)
+2026년 12월 9일(수)에 나온 기사 29건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-09.md)
 
 ::: v-pre
 
-- [정부, 무인 자율주행 상용화 속도 낸다…실증도시 확대·서비스 사업자 제도화 추진](https://www.aitimes.kr/news/articleView.html?idxno=43090)
-  <small>인공지능신문 · 16:48</small>
-- [뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구](https://www.aitimes.com/news/articleView.html?idxno=218228)
-  <small>AI타임스 · 16:46</small>
-- [경북교육청, 인공지능(AI) 기반 자유탐구 프로그램 통한 학생 주도적 배움 확대](https://www.dailydgnews.com/news/article.html?no=271725)
-  <small>데일리대구경북뉴스 · 16:45</small>
-- [현장 맞춤 교수법부터 인공지능(AI) 실시간 통‧번역까지, 이주배경학생 밀착 지원 강화](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IMkhyWU5NWVBoT0tVVWl1ZXRJZ0ZrRm03b3Z2cmMxZ2xHQzl1bC1tUTcyQk5aaDVOZlZyY3pEZXhJNmR1WGwtakZPQlVwUmtSM1A4NV9Gd01NdTNOVVJ1dEVCbDVZdw?oc=5)
-  <small>데일리대구경북뉴스 · 16:43</small>
-- [이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화](https://www.aitimes.com/news/articleView.html?idxno=218233)
-  <small>AI타임스 · 16:42</small>
+- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)
+  <small>The Verge · 06:31</small>
+- [메타, 소형 모델 '뮤즈 엠버 1\.1' 출시…성능 높이고 작업 비용 절반으로](https://www.aitimes.com/news/articleView.html?idxno=218236)
+  <small>AI타임스 · 06:24</small>
+- [구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로](https://www.aitimes.com/news/articleView.html?idxno=218235)
+  <small>AI타임스 · 05:52</small>
+- [Concept raises \$18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
+  <small>TechCrunch · 05:32</small>
+- [Interesting fact\: Nvidia took Enron’s place on the S\&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
+  <small>TechCrunch · 05:08</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 8일(화)에 나온 기사 49건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-08.md)
+2026년 12월 9일(수)에 나온 기사 9건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-09.md)
 
 ::: v-pre
 
-- [미국 기업 74% "5년 내 지능형 로봇 도입"…현재 도입은 4% 그쳐](https://www.aitimes.com/news/articleView.html?idxno=218224)
-  <small>AI타임스 · 16:28</small>
-- [오늘의 로봇 기업 주식 시세(2026-12-08)](https://www.irobotnews.com/news/articleView.html?idxno=50006)
-  <small>로봇신문 · 15:41</small>
-- [경북 해수욕장 안전관리 바뀐다…AI·로봇으로 사고 예방·구조 대응, 한국로봇융합연구원 연구용역 최종보고회](https://www.hidomin.com/news/articleView.html?idxno=732839)
-  <small>경북도민일보 · 15:19</small>
-- [AMD, 로봇 시뮬레이션 업체 로보텍AI 인수](https://www.thelec.kr/news/articleView.html?idxno=66509)
-  <small>디일렉 · 15:06</small>
-- [낙동강하구에코센터, 로봇 해설사 도입한다](http://mobile.busan.com/view/busan/view.php?code=2026112711173247967)
-  <small>부산일보 · 14:59</small>
+- [“日 로봇은 춤출 필요가 없다”… 화려한 휴머노이드 대신 ‘AI 산업용 로봇’ 집중](https://www.g-enews.com/article/World/2026/12/20261208174030430c8c1c064d_1)
+  <small>글로벌이코노믹 · 05:50</small>
+- [Burro’s mobile robots finding new fields of work](https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/)
+  <small>The Robot Report · 03:44</small>
+- [美 앤스로픽, 피지컬 AI 안전성 문제 제기…“텍스트 판단과 실제 행동은 달라”](https://www.irobotnews.com/news/articleView.html?idxno=50013)
+  <small>로봇신문 · 01:10</small>
+- [中 긱플러스, 휴머노이드 로봇 ‘지노1’ 고객사 물류창고에 출하](https://www.irobotnews.com/news/articleView.html?idxno=50008)
+  <small>로봇신문 · 01:06</small>
+- [美 존스홉킨스대, 넘어지거나 모터 과열 없이 8시간 작동하는 휴머노이드 기술 개발](https://www.irobotnews.com/news/articleView.html?idxno=50012)
+  <small>로봇신문 · 01:01</small>
 
 :::
