@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 8일(화)에 나온 기사 45건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-08.md)
+2026년 12월 8일(화)에 나온 기사 93건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-08.md)
 
 ::: v-pre
 
-- [AI '사고 회로' 역추적해 잘못된 결과 바로잡는다](https://www.dongascience.com/ko/news/81301)
-  <small>DongA Science · 11:45</small>
-- [엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성](https://www.aitimes.com/news/articleView.html?idxno=218201)
-  <small>AI타임스 · 11:44</small>
-- [김포시, 인공지능(AI)·데이터로 행정 패러다임 바꾼다…시민체감형 혁신 플랫폼 완성](https://www.sankyungilbo.com/news/articleView.html?idxno=542937)
-  <small>산경일보 · 11:42</small>
-- [코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시](https://www.aitimes.com/news/articleView.html?idxno=218204)
-  <small>AI타임스 · 11:37</small>
-- [메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급](https://www.aitimes.com/news/articleView.html?idxno=218202)
-  <small>AI타임스 · 11:37</small>
+- [정부, 무인 자율주행 상용화 속도 낸다…실증도시 확대·서비스 사업자 제도화 추진](https://www.aitimes.kr/news/articleView.html?idxno=43090)
+  <small>인공지능신문 · 16:48</small>
+- [뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구](https://www.aitimes.com/news/articleView.html?idxno=218228)
+  <small>AI타임스 · 16:46</small>
+- [경북교육청, 인공지능(AI) 기반 자유탐구 프로그램 통한 학생 주도적 배움 확대](https://www.dailydgnews.com/news/article.html?no=271725)
+  <small>데일리대구경북뉴스 · 16:45</small>
+- [현장 맞춤 교수법부터 인공지능(AI) 실시간 통‧번역까지, 이주배경학생 밀착 지원 강화](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IMkhyWU5NWVBoT0tVVWl1ZXRJZ0ZrRm03b3Z2cmMxZ2xHQzl1bC1tUTcyQk5aaDVOZlZyY3pEZXhJNmR1WGwtakZPQlVwUmtSM1A4NV9Gd01NdTNOVVJ1dEVCbDVZdw?oc=5)
+  <small>데일리대구경북뉴스 · 16:43</small>
+- [이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화](https://www.aitimes.com/news/articleView.html?idxno=218233)
+  <small>AI타임스 · 16:42</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 8일(화)에 나온 기사 23건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-08.md)
+2026년 12월 8일(화)에 나온 기사 49건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-08.md)
 
 ::: v-pre
 
-- [아이씨에이치, 휴머노이드 로봇용 소재 공급 영역 확대](https://www.newspim.com/news/view/20261208000512)
-  <small>뉴스핌 · 11:27</small>
-- [모빌테크, 가상에서 배운 AI로 ‘이기종 로봇’ 한 번에 움직인다](https://www.ddaily.co.kr/page/view/2026120810014885332)
-  <small>디지털데일리 · 10:06</small>
-- [컵을 옮기면, 로봇은 어디를 잡을까?](https://www.korea.kr/video/index.html?newsId=148977426)
-  <small>정책브리핑 · 09:55</small>
-- [하이로보틱스, ‘하이픽 클라임’ 전 세계 계약 로봇 2만 대 돌파](https://www.klnews.co.kr/news/articleView.html?idxno=323919)
-  <small>물류신문 · 08:48</small>
-- [로봇수술 1만례 기념 심포지엄 개최](https://www.khanews.com/news/articleView.html?idxno=253803)
-  <small>병원신문 · 08:40</small>
+- [미국 기업 74% "5년 내 지능형 로봇 도입"…현재 도입은 4% 그쳐](https://www.aitimes.com/news/articleView.html?idxno=218224)
+  <small>AI타임스 · 16:28</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-08)](https://www.irobotnews.com/news/articleView.html?idxno=50006)
+  <small>로봇신문 · 15:41</small>
+- [경북 해수욕장 안전관리 바뀐다…AI·로봇으로 사고 예방·구조 대응, 한국로봇융합연구원 연구용역 최종보고회](https://www.hidomin.com/news/articleView.html?idxno=732839)
+  <small>경북도민일보 · 15:19</small>
+- [AMD, 로봇 시뮬레이션 업체 로보텍AI 인수](https://www.thelec.kr/news/articleView.html?idxno=66509)
+  <small>디일렉 · 15:06</small>
+- [낙동강하구에코센터, 로봇 해설사 도입한다](http://mobile.busan.com/view/busan/view.php?code=2026112711173247967)
+  <small>부산일보 · 14:59</small>
 
 :::
