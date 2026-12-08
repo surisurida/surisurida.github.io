@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 8일(화)에 나온 기사 12건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-08.md)
+2026년 12월 8일(화)에 나온 기사 45건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-08.md)
 
 ::: v-pre
 
-- [테슬라·스페이스X, 합병 협상 중단\.\.\.머스크의 AI 통합 구상 차질](https://www.aitimes.com/news/articleView.html?idxno=218198)
-  <small>AI타임스 · 06:45</small>
-- [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
-  <small>TechCrunch · 06:23</small>
-- [인천대, 내년 정보기술대학→ '인공지능대학'으로 학제 개편](https://www.mediaic.co.kr/news/articleView.html?idxno=86173)
-  <small>미디어인천신문 · 05:47</small>
-- [AI가 만든 코드, 학생이 검증한다… 인천대 인공지능대학 개편](https://www.theicn.co.kr/news/articleView.html?idxno=12175)
-  <small>THE인천 · 05:10</small>
-- [인공지능 거품론에 흔들린 반도체, 30% 밀릴 때 헬스케어는 20% 뛰었다](https://www.g-enews.com/article/Economy/2026/12/202612071618394897fda4f5ab74_1)
-  <small>글로벌이코노믹 · 05:00</small>
+- [AI '사고 회로' 역추적해 잘못된 결과 바로잡는다](https://www.dongascience.com/ko/news/81301)
+  <small>DongA Science · 11:45</small>
+- [엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성](https://www.aitimes.com/news/articleView.html?idxno=218201)
+  <small>AI타임스 · 11:44</small>
+- [김포시, 인공지능(AI)·데이터로 행정 패러다임 바꾼다…시민체감형 혁신 플랫폼 완성](https://www.sankyungilbo.com/news/articleView.html?idxno=542937)
+  <small>산경일보 · 11:42</small>
+- [코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시](https://www.aitimes.com/news/articleView.html?idxno=218204)
+  <small>AI타임스 · 11:37</small>
+- [메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급](https://www.aitimes.com/news/articleView.html?idxno=218202)
+  <small>AI타임스 · 11:37</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 8일(화)에 나온 기사 13건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-08.md)
+2026년 12월 8일(화)에 나온 기사 23건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-08.md)
 
 ::: v-pre
 
-- [IROS 2026 – Robots, read the room](https://robohub.org/iros-2026-robots-read-the-room/)
-  <small>Robohub · 05:51</small>
-- [Inside Motional’s road to driverless robotaxis with Uber](https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/)
-  <small>The Robot Report · 03:53</small>
-- [중국 로봇 기업 줄도산… 2년 새 29곳 무너졌다](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMV80UGRXbzg2M2xLNnVDbng2MmRJdVNMUnYxY3Rwc1Bsb0d2enExT2R5MEVBVmhtTlhNWEQ1VlViclZzbEd3WWNNbzBqTTUwNExYbHhLQ3BMeUVmekQzYzdGTkNVOWdZUk5xMkRQbFhOekU1WEJGV05fbWRLaDZVU2hGcTA2aVJw?oc=5)
-  <small>조선일보 · 03:00</small>
-- [스위스로그, 美 메드라인시설 두곳에 오토스토어 추가 설치](https://www.irobotnews.com/news/articleView.html?idxno=49994)
-  <small>로봇신문 · 02:30</small>
-- [佛 엑소텍, 연말 성수기 프낙 다르티 물류 용량 확대 지원](https://www.irobotnews.com/news/articleView.html?idxno=49993)
-  <small>로봇신문 · 02:27</small>
+- [아이씨에이치, 휴머노이드 로봇용 소재 공급 영역 확대](https://www.newspim.com/news/view/20261208000512)
+  <small>뉴스핌 · 11:27</small>
+- [모빌테크, 가상에서 배운 AI로 ‘이기종 로봇’ 한 번에 움직인다](https://www.ddaily.co.kr/page/view/2026120810014885332)
+  <small>디지털데일리 · 10:06</small>
+- [컵을 옮기면, 로봇은 어디를 잡을까?](https://www.korea.kr/video/index.html?newsId=148977426)
+  <small>정책브리핑 · 09:55</small>
+- [하이로보틱스, ‘하이픽 클라임’ 전 세계 계약 로봇 2만 대 돌파](https://www.klnews.co.kr/news/articleView.html?idxno=323919)
+  <small>물류신문 · 08:48</small>
+- [로봇수술 1만례 기념 심포지엄 개최](https://www.khanews.com/news/articleView.html?idxno=253803)
+  <small>병원신문 · 08:40</small>
 
 :::
