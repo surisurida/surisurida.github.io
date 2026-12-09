@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 9일(수)에 나온 기사 65건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-09.md)
+2026년 12월 9일(수)에 나온 기사 105건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-09.md)
 
 ::: v-pre
 
-- [앤트로픽, '클로드' 암호 해독 연구 금지\.\.\.전문 연구자도 제한](https://www.aitimes.com/news/articleView.html?idxno=218241)
-  <small>AI타임스 · 11:45</small>
-- [전남대, 23\.2억 규모 GPU 클러스터 추진…서남권 대학에 연산자원 원격 배분](https://www.aitimes.com/news/articleView.html?idxno=218239)
-  <small>AI타임스 · 11:34</small>
-- [삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수](https://www.aitimes.com/news/articleView.html?idxno=218240)
-  <small>AI타임스 · 11:31</small>
-- [스미스 MS 사장 겸 부회장, AI 통제권 상실 경고…“2027년 상반기까지 강력한 AI 안전법 마련해야”](https://www.aitimes.kr/news/articleView.html?idxno=43117)
-  <small>인공지능신문 · 11:26</small>
-- ["공문 검수기 바로검토" 양평군(군수 전진선)은 인공지능(AI)과 데이터를 활용한 행정업무](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15NHhPRm5zLThTdUNyR3BSLV9zaXdWTEpwRGxsTGs3T0lCTVJhREZVNF9QeUcxUFdEVVg1WE1GZ3JtY1RRUmRka0ZuamY5dEZNaWNaWmhR?oc=5)
-  <small>뉴스21 통신 · 11:22</small>
+- [앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장](https://www.aitimes.com/news/articleView.html?idxno=218269)
+  <small>AI타임스 · 16:45</small>
+- [경남교육청, 인공지능 교육정책 컨트롤타워 출범](https://www.idomin.com/news/articleView.html?idxno=2021875)
+  <small>경남도민일보 · 16:38</small>
+- [한국 AI 반도체, “선수는 있지만 팀이 없다”…최종현학술원, 칩 넘어 시스템 경쟁력 확보해야](https://www.aitimes.kr/news/articleView.html?idxno=43120)
+  <small>인공지능신문 · 16:34</small>
+- [원주 의료기기·대만 신주 인공지능 기술 결합…산업협력 확대](https://stock.mk.co.kr/news/view/1214356)
+  <small>매일경제 마켓 · 16:25</small>
+- [오픈AI, '코덱스'로 위험도 9\.8점 보안 취약점 발견·대응 지원](https://www.aitimes.com/news/articleView.html?idxno=218265)
+  <small>AI타임스 · 16:21</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 9일(수)에 나온 기사 32건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-09.md)
+2026년 12월 9일(수)에 나온 기사 65건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-09.md)
 
 ::: v-pre
 
-- [배민 배달로봇 '딜리', 자율주행 비율 99\.2%…관제 효율도 10배 개선](https://www.shinailbo.co.kr/news/articleView.html?idxno=5092018)
-  <small>신아일보 · 11:10</small>
-- [특징주, 티엑스알로보틱스-로봇(산업용\/협동로봇 등) 테마 상승세에 5\.45% ↑](https://stock.mk.co.kr/news/view/1214130)
-  <small>매일경제 마켓 · 11:03</small>
-- [특징주, 엔젤로보틱스-피지컬 AI\/휴머노이드 로봇 테마 상승세에 5\.39% ↑](https://stock.mk.co.kr/news/view/1214129)
-  <small>매일경제 마켓 · 11:03</small>
-- [특징주, 한국피아이엠-피지컬 AI\/휴머노이드 로봇 테마 상승세에 5\.7% ↑](https://stock.mk.co.kr/news/view/1214128)
-  <small>매일경제 마켓 · 11:03</small>
-- [특징주, 한라캐스트-피지컬 AI\/휴머노이드 로봇 테마 상승세에 5\.1% ↑](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkRUhCY3E0ZEU1WHppNUhfbnR2RU5yU0FCQ290M0ZMMUduczZYVlpBTUVRbWZEMDQyQURZdHNWME9yaTZZS0E5eTFtTWM5bVBBR2c?oc=5)
-  <small>매일경제 마켓 · 11:03</small>
+- [iH, 인천로봇랜드 산업용지 첫 분양··· 필지 26개 7만1544㎡ 공급](https://www.incheontoday.com/news/articleView.html?idxno=327536)
+  <small>인천투데이 · 16:09</small>
+- [SKT, 6G로 로봇·차량 원격 제어…AI 융합 통신 기술 공개](https://www.m-i.kr/news/articleView.html?idxno=2029052)
+  <small>매일일보 · 15:59</small>
+- [삼성전자, AI 네트워크 활용해 피지컬 AI 실증](https://www.irobotnews.com/news/articleView.html?idxno=50028)
+  <small>로봇신문 · 15:56</small>
+- [\[중국 특징주\] 해격통신, 로봇·드론 통합 '피지컬 AI' 기술 공개](https://www.newspim.com/news/view/20261209001026)
+  <small>뉴스핌 · 15:54</small>
+- [문혁수 LG이노텍 사장, 카메라 이어 AI 기판·로봇 부품 키운다](https://www.m-i.kr/news/articleView.html?idxno=2029067)
+  <small>매일일보 · 15:47</small>
 
 :::
