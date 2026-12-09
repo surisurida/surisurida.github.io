@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 9일(수)에 나온 기사 105건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-09.md)
+2026년 12월 10일(목)에 나온 기사 15건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-10.md)
 
 ::: v-pre
 
-- [앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장](https://www.aitimes.com/news/articleView.html?idxno=218269)
-  <small>AI타임스 · 16:45</small>
-- [경남교육청, 인공지능 교육정책 컨트롤타워 출범](https://www.idomin.com/news/articleView.html?idxno=2021875)
-  <small>경남도민일보 · 16:38</small>
-- [한국 AI 반도체, “선수는 있지만 팀이 없다”…최종현학술원, 칩 넘어 시스템 경쟁력 확보해야](https://www.aitimes.kr/news/articleView.html?idxno=43120)
-  <small>인공지능신문 · 16:34</small>
-- [원주 의료기기·대만 신주 인공지능 기술 결합…산업협력 확대](https://stock.mk.co.kr/news/view/1214356)
-  <small>매일경제 마켓 · 16:25</small>
-- [오픈AI, '코덱스'로 위험도 9\.8점 보안 취약점 발견·대응 지원](https://www.aitimes.com/news/articleView.html?idxno=218265)
-  <small>AI타임스 · 16:21</small>
+- [Nvidia has reduced Jensen Huang’s salary to \$1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
+  <small>TechCrunch · 06:48</small>
+- [World Mechanics launches with \$30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/)
+  <small>TechCrunch · 06:17</small>
+- [Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China](https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/)
+  <small>Ars Technica · 06:15</small>
+- [구글, '제미나이 에이전트' 출시\.\.\.클로드·GPT·MS 365까지 품었다](https://www.aitimes.com/news/articleView.html?idxno=218273)
+  <small>AI타임스 · 06:01</small>
+- [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
+  <small>TechCrunch · 05:53</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 9일(수)에 나온 기사 65건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-09.md)
+2026년 12월 10일(목)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-10.md)
 
 ::: v-pre
 
-- [iH, 인천로봇랜드 산업용지 첫 분양··· 필지 26개 7만1544㎡ 공급](https://www.incheontoday.com/news/articleView.html?idxno=327536)
-  <small>인천투데이 · 16:09</small>
-- [SKT, 6G로 로봇·차량 원격 제어…AI 융합 통신 기술 공개](https://www.m-i.kr/news/articleView.html?idxno=2029052)
-  <small>매일일보 · 15:59</small>
-- [삼성전자, AI 네트워크 활용해 피지컬 AI 실증](https://www.irobotnews.com/news/articleView.html?idxno=50028)
-  <small>로봇신문 · 15:56</small>
-- [\[중국 특징주\] 해격통신, 로봇·드론 통합 '피지컬 AI' 기술 공개](https://www.newspim.com/news/view/20261209001026)
-  <small>뉴스핌 · 15:54</small>
-- [문혁수 LG이노텍 사장, 카메라 이어 AI 기판·로봇 부품 키운다](https://www.m-i.kr/news/articleView.html?idxno=2029067)
-  <small>매일일보 · 15:47</small>
+- [앤트로픽, 로봇 직접 개발에도 나서…채용공고 올렸다 삭제](https://stock.mk.co.kr/news/view/1214578)
+  <small>매일경제 마켓 · 05:22</small>
+- [Inside Neuralink’s brain-controlled robot arm](https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/)
+  <small>The Robot Report · 04:41</small>
+- [한층 진화한 학교급식 조리로봇](https://www.fsnews.co.kr/news/articleView.html?idxno=62917)
+  <small>대한급식신문 · 01:19</small>
+- [A surgeon’s take on J\&J’s Monarch robot for kidney stones](https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/)
+  <small>The Robot Report · 00:40</small>
+- [\[단독\]LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략](https://www.donga.com/news/Economy/article/all/20261209/135172146/2)
+  <small>동아일보 · 00:30</small>
 
 :::
