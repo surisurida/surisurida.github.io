@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 9일(수)에 나온 기사 29건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-09.md)
+2026년 12월 9일(수)에 나온 기사 65건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-09.md)
 
 ::: v-pre
 
-- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)
-  <small>The Verge · 06:31</small>
-- [메타, 소형 모델 '뮤즈 엠버 1\.1' 출시…성능 높이고 작업 비용 절반으로](https://www.aitimes.com/news/articleView.html?idxno=218236)
-  <small>AI타임스 · 06:24</small>
-- [구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로](https://www.aitimes.com/news/articleView.html?idxno=218235)
-  <small>AI타임스 · 05:52</small>
-- [Concept raises \$18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
-  <small>TechCrunch · 05:32</small>
-- [Interesting fact\: Nvidia took Enron’s place on the S\&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
-  <small>TechCrunch · 05:08</small>
+- [앤트로픽, '클로드' 암호 해독 연구 금지\.\.\.전문 연구자도 제한](https://www.aitimes.com/news/articleView.html?idxno=218241)
+  <small>AI타임스 · 11:45</small>
+- [전남대, 23\.2억 규모 GPU 클러스터 추진…서남권 대학에 연산자원 원격 배분](https://www.aitimes.com/news/articleView.html?idxno=218239)
+  <small>AI타임스 · 11:34</small>
+- [삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수](https://www.aitimes.com/news/articleView.html?idxno=218240)
+  <small>AI타임스 · 11:31</small>
+- [스미스 MS 사장 겸 부회장, AI 통제권 상실 경고…“2027년 상반기까지 강력한 AI 안전법 마련해야”](https://www.aitimes.kr/news/articleView.html?idxno=43117)
+  <small>인공지능신문 · 11:26</small>
+- ["공문 검수기 바로검토" 양평군(군수 전진선)은 인공지능(AI)과 데이터를 활용한 행정업무](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15NHhPRm5zLThTdUNyR3BSLV9zaXdWTEpwRGxsTGs3T0lCTVJhREZVNF9QeUcxUFdEVVg1WE1GZ3JtY1RRUmRka0ZuamY5dEZNaWNaWmhR?oc=5)
+  <small>뉴스21 통신 · 11:22</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 9일(수)에 나온 기사 9건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-09.md)
+2026년 12월 9일(수)에 나온 기사 32건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-09.md)
 
 ::: v-pre
 
-- [“日 로봇은 춤출 필요가 없다”… 화려한 휴머노이드 대신 ‘AI 산업용 로봇’ 집중](https://www.g-enews.com/article/World/2026/12/20261208174030430c8c1c064d_1)
-  <small>글로벌이코노믹 · 05:50</small>
-- [Burro’s mobile robots finding new fields of work](https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/)
-  <small>The Robot Report · 03:44</small>
-- [美 앤스로픽, 피지컬 AI 안전성 문제 제기…“텍스트 판단과 실제 행동은 달라”](https://www.irobotnews.com/news/articleView.html?idxno=50013)
-  <small>로봇신문 · 01:10</small>
-- [中 긱플러스, 휴머노이드 로봇 ‘지노1’ 고객사 물류창고에 출하](https://www.irobotnews.com/news/articleView.html?idxno=50008)
-  <small>로봇신문 · 01:06</small>
-- [美 존스홉킨스대, 넘어지거나 모터 과열 없이 8시간 작동하는 휴머노이드 기술 개발](https://www.irobotnews.com/news/articleView.html?idxno=50012)
-  <small>로봇신문 · 01:01</small>
+- [배민 배달로봇 '딜리', 자율주행 비율 99\.2%…관제 효율도 10배 개선](https://www.shinailbo.co.kr/news/articleView.html?idxno=5092018)
+  <small>신아일보 · 11:10</small>
+- [특징주, 티엑스알로보틱스-로봇(산업용\/협동로봇 등) 테마 상승세에 5\.45% ↑](https://stock.mk.co.kr/news/view/1214130)
+  <small>매일경제 마켓 · 11:03</small>
+- [특징주, 엔젤로보틱스-피지컬 AI\/휴머노이드 로봇 테마 상승세에 5\.39% ↑](https://stock.mk.co.kr/news/view/1214129)
+  <small>매일경제 마켓 · 11:03</small>
+- [특징주, 한국피아이엠-피지컬 AI\/휴머노이드 로봇 테마 상승세에 5\.7% ↑](https://stock.mk.co.kr/news/view/1214128)
+  <small>매일경제 마켓 · 11:03</small>
+- [특징주, 한라캐스트-피지컬 AI\/휴머노이드 로봇 테마 상승세에 5\.1% ↑](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkRUhCY3E0ZEU1WHppNUhfbnR2RU5yU0FCQ290M0ZMMUduczZYVlpBTUVRbWZEMDQyQURZdHNWME9yaTZZS0E5eTFtTWM5bVBBR2c?oc=5)
+  <small>매일경제 마켓 · 11:03</small>
 
 :::
