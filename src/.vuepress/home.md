@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 11일(금)에 나온 기사 15건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-11.md)
+2026년 12월 11일(금)에 나온 기사 36건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-11.md)
 
 ::: v-pre
 
-- [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)
-  <small>The Verge · 06:28</small>
-- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
-  <small>TechCrunch · 06:20</small>
-- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
-  <small>TechCrunch · 06:14</small>
-- [아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정](https://www.aitimes.com/news/articleView.html?idxno=218318)
-  <small>AI타임스 · 05:20</small>
-- [Amazon will release mobile AI gadgets in 2027\. Customers “want it,” Panay says\.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/)
-  <small>Ars Technica · 04:48</small>
+- [500만 국민 참여한 전 국민 AI 경진대회…내년 AI 에이전트·피지컬 AI로 확대](https://www.aitimes.kr/news/articleView.html?idxno=43150)
+  <small>인공지능신문 · 11:38</small>
+- [서울아산병원, 현장 직원이 주도하는 AI 의료 혁신…업무개선 아이디어 250건 발굴](https://www.aitimes.kr/news/articleView.html?idxno=43142)
+  <small>인공지능신문 · 11:29</small>
+- [애브비, 인공지능 지원 신약 후보물질 설계 제휴](http://m.yakup.com/news/?mode=view&cat=16&cat2=&cat3=0&nid=336493)
+  <small>약업신문 · 11:28</small>
+- [KB금융, 소비자생활협동조합 AI 전환에 10억원 지원…지역사회 디지털 격차 해소](https://www.aitimes.kr/news/articleView.html?idxno=43141)
+  <small>인공지능신문 · 10:49</small>
+- [용인중앙시장, ‘인공지능 전자 광고판’ 운영](https://www.incheonilbo.com/news/articleView.html?idxno=1339145)
+  <small>인천일보 · 10:37</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 11일(금)에 나온 기사 6건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-11.md)
+2026년 12월 11일(금)에 나온 기사 22건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-11.md)
 
 ::: v-pre
 
-- [인천로봇랜드 17년 만에 첫 산업용지 분양…로봇산업 집적화 본격화](https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043815)
-  <small>기호일보 · 06:04</small>
-- [37kg 로봇이 1\.4톤 자동차를 끌면 벌어지는 일](https://www.etnews.com/20261209000286)
-  <small>전자신문 · 06:00</small>
-- [Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)
-  <small>The Robot Report · 01:27</small>
-- [코윈로보틱스, 반도체 Wafer 이송 로봇 사업 본격화](https://www.irobotnews.com/news/articleView.html?idxno=50055)
-  <small>로봇신문 · 01:18</small>
-- [中 갤봇, '학습 성능' 높인 휴머노이드 로봇 신제품 공개](https://www.irobotnews.com/news/articleView.html?idxno=50047)
-  <small>로봇신문 · 00:37</small>
+- [휴머노이드·사족보행 로봇이 시장 바꾼다…2027년 로봇 매출 71조 원](https://www.epnc.co.kr/news/articleView.html?idxno=411086)
+  <small>테크월드 · 11:00</small>
+- [온실 수확 로봇 ‘차로보틱스’, 팁스 선정…AI 로봇 시스템 개발](https://wowtale.net/2026/12/11/269441/)
+  <small>와우테일 · 10:57</small>
+- [\[특징주\] CES發 로봇주 기대감…하이젠알앤엠 20%↑](https://www.newspim.com/news/view/20261211000427)
+  <small>뉴스핌 · 10:55</small>
+- [중국 20년 걸린 휴머노이드 로봇 공급망, 미국은 몇 년이면 될까?](https://www.itdaily.kr/news/articleView.html?idxno=243621)
+  <small>아이티데일리 · 10:09</small>
+- [\[특징주\] 한국피아이엠, 美 로봇 공급에 상한가 근접](https://www.newspim.com/news/view/20261211000268)
+  <small>뉴스핌 · 09:54</small>
 
 :::
