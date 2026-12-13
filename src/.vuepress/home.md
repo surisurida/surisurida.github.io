@@ -2,38 +2,36 @@
 
 ## AI 뉴스
 
-2026년 12월 13일(일)에 나온 기사 44건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-13.md)
+2026년 12월 14일(월)에 나온 기사 4건 중 최근 4건입니다. [전체 보기](/news/ai/2026-12-14.md)
 
 ::: v-pre
 
-- [사람과 통화할 권리 \[이서윤의 인공지능\&인권지능\]](https://www.hani.co.kr/arti/opinion/column/1291778.html)
-  <small>한겨레 · 18:41</small>
-- ["12시간 만에 3D 게임 제작"\.\.\.GPT-6\.3 아스트라에 쏟아지는 호평](https://www.aitimes.com/news/articleView.html?idxno=218392)
-  <small>AI타임스 · 18:20</small>
-- [뉴섬, 퇴임 앞두고 AI 규제 강화\.\.\.RSI 제한 추진·AI 해고 신고 의무화](https://www.aitimes.com/news/articleView.html?idxno=218395)
-  <small>AI타임스 · 18:15</small>
-- [SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택](https://www.aitimes.com/news/articleView.html?idxno=218393)
-  <small>AI타임스 · 18:05</small>
-- [소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다](https://www.aitimes.com/news/articleView.html?idxno=218394)
-  <small>AI타임스 · 18:03</small>
+- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+  <small>TechCrunch · 04:33</small>
+- [인공지능 초과수익 2028년 정점…엔비디아·빅테크 투자 압박](https://www.g-enews.com/article/World/2026/12/202612131650326101fbbec65dfb_1)
+  <small>글로벌이코노믹 · 03:15</small>
+- [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+  <small>TechCrunch · 01:00</small>
+- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+  <small>TechCrunch · 00:00</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 13일(일)에 나온 기사 10건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-13.md)
+2026년 12월 14일(월)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-14.md)
 
 ::: v-pre
 
-- [로봇 양산 경쟁 본격화…휴머노이드 ETF '질주'](https://www.hankyung.com/article/2026121368081)
-  <small>한국경제 · 18:12</small>
-- [삼성전자, 16일부터 글로벌 전략회의…로봇·AI로 DX 적자 돌파구 모색](https://www.khan.co.kr/article/202612131638001)
-  <small>경향신문 · 16:38</small>
-- [LG디스플레이, 사람과 눈 맞추는 로봇용 화면 개발](https://www.m-i.kr/news/articleView.html?idxno=2030358)
-  <small>매일일보 · 13:45</small>
-- [215조 실탄 쌓은 삼성, 공조 다음 빅딜은 바이오·로봇?](https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425756)
-  <small>시사저널e · 12:01</small>
-- [삼성전자, 내년 실적 반등 해법 모색…AI·로봇·반도체 전략 재점검](https://www.g-enews.com/article/Economy/2026/12/202612131045574951112616b072_1)
-  <small>글로벌이코노믹 · 10:50</small>
+- [중칭 로보틱스, 휴머노이드 로봇 원가 10만 위안 벽 깼다…가정 보급 초읽기](https://www.g-enews.com/article/World/2026/12/2026121320133385172bd56fbc3c_1)
+  <small>글로벌이코노믹 · 04:10</small>
+- [금주의 로봇 캘린더(2026\. 12\. 14\~ 12\. 20)](https://www.irobotnews.com/news/articleView.html?idxno=50086)
+  <small>로봇신문 · 01:03</small>
+- [美 테라다인 로보틱스, 中 두봇 상대 협동로봇 특허소송 제기](https://www.irobotnews.com/news/articleView.html?idxno=50085)
+  <small>로봇신문 · 00:32</small>
+- [美 AMC 로보틱스, CES 2027서 바퀴형 4족보행 로봇·AI 로봇팔 선보인다](https://www.irobotnews.com/news/articleView.html?idxno=50084)
+  <small>로봇신문 · 00:18</small>
+- [글로벌 병원 물류로봇 시장, 2030년 59억6000만달러 전망](https://www.irobotnews.com/news/articleView.html?idxno=50083)
+  <small>로봇신문 · 00:14</small>
 
 :::
