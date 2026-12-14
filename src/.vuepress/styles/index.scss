@@ -148,10 +148,12 @@
     }
   }
 
-  // 일정 표의 D-day와 시장 칸은 짧으므로 글자 단위로 줄이 바뀌지 않게 합니다.
+  // 일정 표의 D와 시장 칸은 짧으므로 글자 단위로 줄이 바뀌지 않게 합니다.
   table:not(.market-themes) {
     th:nth-child(1),
     td:nth-child(1),
+    th:nth-child(2),
+    td:nth-child(2),
     th:nth-child(3),
     td:nth-child(3) {
       white-space: nowrap;
