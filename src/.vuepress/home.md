@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 14일(월)에 나온 기사 9건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-14.md)
+2026년 12월 14일(월)에 나온 기사 34건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-14.md)
 
 ::: v-pre
 
-- [국립낙동강생물자원관, 인공지능(AI) 챗봇 ‘담이봇’으로 24시간 정보 안내](https://www.dailydgnews.com/news/article.html?no=272242)
-  <small>데일리대구경북뉴스 · 08:53</small>
-- [사진 속 손이 3초 만에 살아 움직인다…UNIST, 400배 빠른 3D 손 아바타 생성 AI 개발](https://www.aitimes.kr/news/articleView.html?idxno=43205)
-  <small>인공지능신문 · 08:33</small>
-- [세종시 행정, 인공지능으로 더 빠르고 똑똑해졌다](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1ZUNQTEpXR2EtMlluNnd1d25XaW9xMzdNV2tHU19OcUFnT3pxeVB2M3hyUU90T1A4N2VqTDBSM2taZjRsUWNndExxLWd1T01DRm9ILVIxSEFzMWpjOW9mMzJTRmJfMkFTR3dBeQ?oc=5)
-  <small>백제뉴스 · 07:45</small>
-- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
-  <small>TechCrunch · 06:51</small>
-- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
-  <small>TechCrunch · 04:33</small>
+- [이스트소프트, '알비서' 베타 출시\.\.\.AI 비서 경쟁 가세](https://www.aitimes.com/news/articleView.html?idxno=218404)
+  <small>AI타임스 · 11:43</small>
+- [카카오, 구글 AI 안경서 카카오톡 쓴다\.\.\.음성 답장·페이스톡 지원](https://www.aitimes.com/news/articleView.html?idxno=218400)
+  <small>AI타임스 · 11:40</small>
+- [미소정보기술, 의사·환자간 대화로 의무기록 쓰는 '닥터M' 공개](https://www.aitimes.com/news/articleView.html?idxno=218408)
+  <small>AI타임스 · 11:40</small>
+- [인트릭스, 메타 '뮤즈' 대응 AI 검색·에이전트 점검 서비스 확대](https://www.aitimes.com/news/articleView.html?idxno=218415)
+  <small>AI타임스 · 11:39</small>
+- [초지능은 누구의 것이어야 하는가…AI 개발 경쟁 넘어 인류의 통제권 확보가 새로운 과제로](https://www.aitimes.kr/news/articleView.html?idxno=43213)
+  <small>인공지능신문 · 11:38</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 14일(월)에 나온 기사 7건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-14.md)
+2026년 12월 14일(월)에 나온 기사 28건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-14.md)
 
 ::: v-pre
 
-- [로봇 ETF 12% 오를 때\.\.\.반도체 레버리지는 17% 급락 \[주간 ETF\]](https://www.m-i.kr/news/articleView.html?idxno=2030399)
-  <small>매일일보 · 08:17</small>
-- [“車보다 돈 되는 로봇”…글로벌 완성차, 휴머노이드 패권 경쟁 \[휴머노이드 상용화 시동\]](https://www.etoday.co.kr/news/view/2659881)
-  <small>이투데이 · 05:00</small>
-- [중칭 로보틱스, 휴머노이드 로봇 원가 10만 위안 벽 깼다…가정 보급 초읽기](https://www.g-enews.com/article/World/2026/12/2026121320133385172bd56fbc3c_1)
-  <small>글로벌이코노믹 · 04:10</small>
-- [금주의 로봇 캘린더(2026\. 12\. 14\~ 12\. 20)](https://www.irobotnews.com/news/articleView.html?idxno=50086)
-  <small>로봇신문 · 01:03</small>
-- [美 테라다인 로보틱스, 中 두봇 상대 협동로봇 특허소송 제기](https://www.irobotnews.com/news/articleView.html?idxno=50085)
-  <small>로봇신문 · 00:32</small>
+- [LG전자, 로봇 움직이는 AI 안전 인증…"로봇 기업 중 처음"](https://news.ifm.kr/news/articleView.html?idxno=487169)
+  <small>경인방송 뉴스 · 11:23</small>
+- [LG전자, ‘로봇용’ 피지컬 AI 안전 인증 획득](https://www.hani.co.kr/arti/economy/marketing/1291881.html)
+  <small>한겨레 · 11:22</small>
+- [한국폴리텍대학 로봇캠퍼스, 경북도 영·호남 상생 장학생 배출](https://www.dailydgnews.com/news/article.html?no=272306)
+  <small>데일리대구경북뉴스 · 10:52</small>
+- [LG전자, 로봇 AI 첫 국제 안전인증…“상용화 문턱 넘었다”](https://www.ekn.kr/web/view.php?key=20261214023102796)
+  <small>에너지경제신문 · 10:48</small>
+- [코오롱FnC, 로봇에 작업복 입힌다…워크웨어 영역 확장](https://www.yna.co.kr/view/AKR20261214043900030)
+  <small>연합뉴스 · 10:32</small>
 
 :::
