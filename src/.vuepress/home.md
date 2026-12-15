@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 15일(화)에 나온 기사 54건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-15.md)
+2026년 12월 15일(화)에 나온 기사 86건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-15.md)
 
 ::: v-pre
 
-- [앤트로픽, 한·일서 리셀러 첫 도입…IT서비스 3사·메가존 '클로드' 판매](https://www.aitimes.com/news/articleView.html?idxno=218457)
-  <small>AI타임스 · 11:43</small>
-- [퀀텀에이아이, 신한라이프 ‘AI 개발 에이전트’ 구축 시동](https://www.aitimes.com/news/articleView.html?idxno=218454)
-  <small>AI타임스 · 11:40</small>
-- [인텔리빅스, SK인천석유화학 공장서 AI 안전관제 실증](https://www.aitimes.com/news/articleView.html?idxno=218452)
-  <small>AI타임스 · 11:40</small>
-- [인핸스, 대규모 FDE 경력직 채용\.\.\.내년 초 50% 증원](https://www.aitimes.com/news/articleView.html?idxno=218451)
-  <small>AI타임스 · 11:39</small>
-- [한국딥러닝, 문서 AI 에이전트 하반기 수주액 4\.6배 증가](https://www.aitimes.com/news/articleView.html?idxno=218447)
-  <small>AI타임스 · 11:39</small>
+- [삼성전자, AI 통신망 활용 로봇 실증…인천선 위험 감지·영암선 정밀 용접](https://www.aitimes.com/news/articleView.html?idxno=218446)
+  <small>AI타임스 · 16:38</small>
+- [환자 위험 신호 놓치는 비율 줄인 AI…전남대 참여 연구팀, 조기경보 성능 검증](https://www.aitimes.com/news/articleView.html?idxno=218448)
+  <small>AI타임스 · 16:36</small>
+- [직장인 AI 공부, "學에서 習으로"\.\.\.휴넷, AI 학습 트렌드 보고서 발간](https://www.aitimes.com/news/articleView.html?idxno=218479)
+  <small>AI타임스 · 16:30</small>
+- [AI 비서도 '부익부 빈익빈'…시험대 오른 AI 대중화](https://zdnet.co.kr/view/?no=20261215091246)
+  <small>지디넷코리아 · 16:18</small>
+- [제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주](https://www.aitimes.com/news/articleView.html?idxno=218476)
+  <small>AI타임스 · 16:17</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 15일(화)에 나온 기사 16건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-15.md)
+2026년 12월 15일(화)에 나온 기사 37건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-15.md)
 
 ::: v-pre
 
-- [\[영상\] AI·로봇 기술 접목…미래형 약국 모델 모색](https://news.google.com/rss/articles/CBMibEFVX3lxTE9xODhHUkdoZ3RaTnRWVGJ2UExJQS1aQWNHNjFFYm5MQjJBODFDX2lRTnVxWjduTTd2cFRRXzJwUzJqQkV2SUhjaVRZaDFzYl96QTNhR0lkaFNScUVxMkxid1BiRHdhV1gzeGNKRg?oc=5)
-  <small>약사공론 · 10:54</small>
-- [버넥트, 포항에 AI 로봇 보안 테스트베드 구축](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOaGhmLVVjb0E3dnhud2dZSkpQQi0zcm15VUJsOWdmT1phb0RTcGx5aVNtSUdQazhfNlF2a1Bkckg2RFFtQjQ4SVBLaDFCRVZsVWwyQ3d4bF9ra3hfbHlaWC03VUhrU1Jl0gFuQVVfeXFMUDZrZ21QX21hdXFheFFmQlpXTEhLNl9jV05uQ3E1SlZpb0RwM2hPb2NETzQxVFdYSWxWXzRfekZPSFEzc2ZqVVNWc3d2NG1WaUUtek4tSGotbVhlM0pWVVVfelVKYUsyVTF5WF9RaFE?oc=5)
-  <small>머니투데이 · 10:15</small>
-- [로봇은 어디서 배울까…피지컬 AI 시대, 산업단지의 새 역할](https://news.google.com/rss/articles/CBMib0FVX3lxTE55LVplcEZWMmlrTVB5SnBZRW43UXYyZ1AtY0lFUFh3Zm5ia2ZpMTA1SXNKc3pZUzJid1VBSU93dG1nLThuUnNNYVhoZjBhZTF1V3NDYllwNll0cmNGbUtSby1uS21FMnpEYTNlWFJSUQ?oc=5)
-  <small>산업단지신문 · 10:14</small>
-- [한국피아이엠, 북미 휴머노이드 로봇용 초정밀 소재 2종 초도 양산 수주](https://news.google.com/rss/articles/CBMiakFVX3lxTFBNY1hOUUhYOUtVXzBPdzNzdlpMRHV5b0EyU1V1cWdHbktwWFlVN19HbXdudTE3RU8tX0JMQTZvTmtNNi1ZWW1aaTlxUngzNFBLNG14bkw2bldYT1RrT3BrNU5IZkw4SF9Wc0E?oc=5)
-  <small>파이낸스스코프 · 09:59</small>
-- [\[투자노트\] 로봇이 바꾸는 자동차 부품사… 현대모비스·에스엘 주목](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmZEeU03SUdaSTFHd0hnX2UyTk9IcnlDWVJmMHRVMTRYSWl2cW5XSXpKVG91ZXFtdUhpeFd5U3drSnpjV2xDcGZfMUdpb0tkZ2RBclhVVENFa2F5amVZWWhFVVBxeV93WUUwQmhXZ3Zva3Brcl9HS3JYZElCa0Y5a05wNUdCdW9n0gGcAUFVX3lxTE9uRWd2SENpZWo5bWVpaTAza3NfcmttNlJFZGJXRXRlZk0xMWkzb1dteUJwWDB5Wm5PdVRLcWZZb3V4VE9MNjFzc282YTRmYUNaZFo3QllOQmZyZjY2d2E4LW8wRDBkcXpiVzJ1ZjdpWUdqd0pjdGtXQnNDUEJsdmhqS1hkWlB5VG53UllVX0xrVjZuVWhzRHdSTW42Xw?oc=5)
-  <small>Chosunbiz · 07:37</small>
+- [한국탄소산업진흥원·한국로봇산업진흥원 '맞손'\.\.\. 탄소소재·로봇산업 협력 강화](https://news.bbsi.co.kr/news/articleView.html?idxno=4125001)
+  <small>BBS · 16:38</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-15)](https://www.irobotnews.com/news/articleView.html?idxno=50116)
+  <small>로봇신문 · 15:37</small>
+- [제조업에 AI 입힌다… 경북도, 피지컬 AI·로봇으로 산업 대전환](https://www.hidomin.com/news/articleView.html?idxno=733933)
+  <small>www\.hidomin\.com · 15:12</small>
+- [사람 어깨너머로 일 배우는 로봇 신입…볼보 공장에 첫 등장](https://zdnet.co.kr/view/?no=20261215145842)
+  <small>지디넷코리아 · 14:58</small>
+- [앤로보틱스, 로봇·플랜트 자동화 접목한 반도체 부산물 재자원화 사업 추진](https://www.mt.co.kr/stock/2026/12/15/2026121514195283613)
+  <small>머니투데이 · 14:33</small>
 
 :::
