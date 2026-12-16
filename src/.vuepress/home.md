@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 16일(수)에 나온 기사 17건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-16.md)
+2026년 12월 16일(수)에 나온 기사 45건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-16.md)
 
 ::: v-pre
 
-- [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
-  <small>The Verge · 06:45</small>
-- [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
-  <small>TechCrunch · 06:34</small>
-- [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
-  <small>The Verge · 06:09</small>
-- [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
-  <small>TechCrunch · 05:49</small>
-- [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
-  <small>TechCrunch · 05:28</small>
+- [AI, 기업 경쟁력의 새로운 격차 만든다…오픈AI, 선도 기업과 일반 기업 간 활용 격차 8\.1배로 확대](https://www.aitimes.kr/news/articleView.html?idxno=43254)
+  <small>인공지능신문 · 11:39</small>
+- [심평원, 인공지능 읽는 심사기준 첫 ‘공개’](https://dailymedi.com/news/news_view.php?wr_id=943737)
+  <small>데일리메디 · 11:38</small>
+- [엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단](https://www.aitimes.com/news/articleView.html?idxno=218498)
+  <small>AI타임스 · 11:36</small>
+- [음악 창작의 경계가 무너졌다…구글, 음악 생성 넘어 기존 음악까지 편집하는 AI ‘리리아 4’ 공개](https://www.aitimes.kr/news/articleView.html?idxno=43253)
+  <small>인공지능신문 · 11:22</small>
+- [‘인공지능 수도 충남’ 추진 제도적 기반 마련](https://www.ccmessage.kr/news/articleView.html?idxno=128015)
+  <small>충청메시지 · 10:59</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 15일(화)에 나온 기사 59건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-15.md)
+2026년 12월 16일(수)에 나온 기사 11건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-16.md)
 
 ::: v-pre
 
-- [\[봇규가 간다\] 로봇, 씨앗을 찾아라 ⑤-② \| 로봇 한 대에 담기에는 많은 이야기, 미래 로봇공학자들의 포트폴리오](https://www.hellot.net/news/article.html?no=117196)
-  <small>헬로티 · 22:41</small>
-- [\[봇규가 간다\] 로봇, 씨앗을 찾아라 ⑤-① \| 로봇 잘 만드는 인재 vs 잘 만든 로봇을 가진 인재\.\.\.누구에게 상장을 줄까?](https://www.hellot.net/news/article.html?no=117195)
-  <small>헬로티 · 21:48</small>
-- [美 패스로보틱스, 안두릴과 ‘옵시디언’ 피지컬 AI 용접 제휴](https://www.irobotnews.com/news/articleView.html?idxno=50125)
-  <small>로봇신문 · 18:05</small>
-- [How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)
-  <small>IEEE Spectrum · 18:00</small>
-- [백내장 수술용 보조로봇 활용 기대감 상승](https://www.irobotnews.com/news/articleView.html?idxno=50124)
-  <small>로봇신문 · 17:58</small>
+- [JW홀딩스, 中 엑스탈파이와 맞손… AI 로봇 기반 실험실시스템 공급](https://www.hitnews.co.kr/news/articleView.html?idxno=81744)
+  <small>히트뉴스 · 10:58</small>
+- [인튜이티브, 국립강원전문과학관에 수술로봇 ‘다빈치’ 기증](https://pharm.edaily.co.kr/news/read?newsId=02646966645679176)
+  <small>팜이데일리 · 10:41</small>
+- [한국로봇융합연구원, 제조업 재직자 대상 피지컬 AI 교육과정 추진](https://www.aitimes.kr/news/articleView.html?idxno=43248)
+  <small>인공지능신문 · 10:31</small>
+- [삼성자산운용, 'KODEX 로봇액티브' 순자산 1조315억원…1개월 수익률 19\.5%](https://www.m-i.kr/news/articleView.html?idxno=2031655)
+  <small>매일일보 · 10:30</small>
+- [JW홀딩스, AI·로봇 기반 '자율실험실' 시장 진출](https://news.bizwatch.co.kr/article/healthcare/2026/12/16/0006)
+  <small>비즈워치 · 10:06</small>
 
 :::
