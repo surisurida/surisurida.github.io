@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 16일(수)에 나온 기사 98건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-16.md)
+2026년 12월 17일(목)에 나온 기사 14건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-17.md)
 
 ::: v-pre
 
-- [구글 '안티그래비티', SSD 수명 단축 오류 수정\.\.\.3시간 반 동안 287GB 기록](https://www.aitimes.com/news/articleView.html?idxno=218519)
-  <small>AI타임스 · 16:43</small>
-- [오픈AI, 미국·국제 AI 감독기구 신설 제안\.\.\.정부 개입 요구 수위 높여](https://www.aitimes.com/news/articleView.html?idxno=218525)
-  <small>AI타임스 · 16:36</small>
-- [플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여](https://www.aitimes.com/news/articleView.html?idxno=218522)
-  <small>AI타임스 · 16:26</small>
-- [【양평】郡,‘ 인공지능(AI) 혁신 대상’ 아주경제 회장상 수상](http://www.ypnews.kr/news/articleView.html?idxno=58516)
-  <small>양평백운신문 · 16:20</small>
-- ["새해엔 닷츠와 갓생 살자"\.\.\.오픈AI, 성수서 체험 팝업 개소](https://www.aitimes.com/news/articleView.html?idxno=218516)
-  <small>AI타임스 · 16:13</small>
+- [State AGs say they don’t need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
+  <small>TechCrunch · 05:48</small>
+- [구글, 사이버 보안 모델 '제미나이 티타늄' 출시\.\.\.미소스도 앞서](https://www.aitimes.com/news/articleView.html?idxno=218530)
+  <small>AI타임스 · 05:48</small>
+- [Muse arrives on Meta AI glasses in the US](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/)
+  <small>TechCrunch · 05:38</small>
+- [Cyera, a cybersecurity startup focused on agent safety, raises \$1B](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)
+  <small>TechCrunch · 04:13</small>
+- [Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/)
+  <small>Ars Technica · 03:47</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 16일(수)에 나온 기사 37건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-16.md)
+2026년 12월 17일(목)에 나온 기사 10건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-17.md)
 
 ::: v-pre
 
-- [\[포토\] 서울대학교 휴머노이드 AI 로봇 센터 개소](https://www.etnews.com/20261216000376)
-  <small>전자신문 · 16:15</small>
-- [한국산업기술시험원 등 3개 기관, ‘산업 로봇용 고성능 동력전달 핵심모듈 실증 인프라 구축’ 연구 성과 발표’](https://www.irobotnews.com/news/articleView.html?idxno=50141)
-  <small>로봇신문 · 15:45</small>
-- [\[포토\] 서울대학교 휴머노이드 AI 로봇 센터 개소식](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0UERjY3ljMFQxTXlnZ003eFR1V0tKUE03MmJudlJBdUl5X0JsSmIxOURfb19Lc2FvN1Y0QzZpU2E4OFJVNTZQaVJjX0ttZw?oc=5)
-  <small>전자신문 · 15:44</small>
-- [오늘의 로봇 기업 주식 시세(2026-12-16)](https://www.irobotnews.com/news/articleView.html?idxno=50139)
-  <small>로봇신문 · 15:39</small>
-- [서울대 휴머노이드 AI 로봇센터 개소…산학 공동연구·실증 거점](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBdEw2OURpRHVmY2hWQUxJZjRkTmJiTHBIOTQxeTF0T21GNlFuVkJubm9Kc3lQUU1YNlNuZ3hEbmxiVjZ3azR5ckFLc3B2MnhWX0hKSnM4THduc29CVTJYaNIBYEFVX3lxTFBBdEw2OURpRHVmY2hWQUxJZjRkTmJiTHBIOTQxeTF0T21GNlFuVkJubm9Kc3lQUU1YNlNuZ3hEbmxiVjZ3azR5ckFLc3B2MnhWX0hKSnM4THduc29CVTJYaA?oc=5)
-  <small>연합뉴스 · 15:09</small>
+- [中 휴머노이드 로봇 양산 임박에 ‘AI 학습 데이터 주문 폭주’](https://www.g-enews.com/article/World/2026/12/202612162231119680c8c1c064d_1)
+  <small>글로벌이코노믹 · 06:45</small>
+- [\[아이랑GO\] 로봇과 춤추고 축구 한 판…피지컬 AI 세계로](https://www.joongang.co.kr/article/25488348)
+  <small>중앙일보 · 06:00</small>
+- [\[퀄컴 날개 펴다 下\] 800억 파라미터 AI 모델도 로봇 구동…드래곤윙 로보틱스 확산](https://www.ddaily.co.kr/page/view/2026121416414694873)
+  <small>디지털데일리 · 06:00</small>
+- [The best of times, the worst of times\: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/)
+  <small>The Robot Report · 05:37</small>
+- [풀스택 로봇 솔루션… 보안-검사-제조물류 혁신](https://www.donga.com/news/Economy/article/all/20261216/135206191/2)
+  <small>동아일보 · 04:30</small>
 
 :::
