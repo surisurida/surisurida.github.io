@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 17일(목)에 나온 기사 96건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-17.md)
+2026년 12월 18일(금)에 나온 기사 18건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-18.md)
 
 ::: v-pre
 
-- [AI가 풀어낸 수학 난제\.\.\.MIT는 증명 검증·타오는 해설 논문 공개](https://www.aitimes.com/news/articleView.html?idxno=218577)
-  <small>AI타임스 · 16:35</small>
-- [올해 포항 10대 뉴스 1위 \`인공지능 데이터센터 착공\`](https://www.imaeil.com/page/view/2026121714280938032)
-  <small>매일신문 · 16:34</small>
-- [티머니모빌리티 "PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어"](https://www.aitimes.com/news/articleView.html?idxno=218574)
-  <small>AI타임스 · 16:19</small>
-- [GPT-6\.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정](https://www.aitimes.com/news/articleView.html?idxno=218573)
-  <small>AI타임스 · 16:18</small>
-- [안민석 교육감 "인공지능 시대, 정답 찍는 교육 끝내야…사교육 의존 구조 깰 것"](https://www.hankyung.com/article/2026121754771)
-  <small>한국경제 · 16:09</small>
+- [OpenAI reportedly delays smart speaker as it mulls potential business use](https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/)
+  <small>Ars Technica · 06:45</small>
+- [클로드, PC 전반서 음성으로 글 작성·편집\.\.\.범용 AI 음성 입력 도구로](https://www.aitimes.com/news/articleView.html?idxno=218582)
+  <small>AI타임스 · 06:09</small>
+- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
+  <small>TechCrunch · 05:58</small>
+- [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
+  <small>TechCrunch · 05:52</small>
+- [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
+  <small>TechCrunch · 04:55</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 17일(목)에 나온 기사 55건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-17.md)
+2026년 12월 18일(금)에 나온 기사 12건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-18.md)
 
 ::: v-pre
 
-- [HL그룹, 섀시 기술로 로봇·드론까지…CES서 새 비전 공개](https://www.m-i.kr/news/articleView.html?idxno=2032500)
-  <small>매일일보 · 16:14</small>
-- [앤트로픽·Arm, AI 하드웨어 연결 표준 개발\.\.\.로봇·공장 설비로 확대](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fdXhHN1Z4Z1VhSk5nSk9XeHNDcWtCdFdsRHFUTUdBS1ZVOFQ3UkNNZUlJbmhlSjJfSGd0NjluOGwzQndORnlweHh3R0JzVXBXOFZ1aVlSSVZNUjJwOVRiaUluWkthNG9WSHc?oc=5)
-  <small>AI타임스 · 16:02</small>
-- [자동차 전문 견적, 가격비교 NO\.1 플랫폼](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvZGU4VlZZTy1qZVp6eDNneWs0eDNEU0puOXhkUjNqMXpFZ1VaekZCaDVBQ1Rtd3M4elluRG4yc3lwLWZ5VGJBWXNmc3M?oc=5)
-  <small>다나와 자동차 · 15:56</small>
-- [한국로봇융합연구원 본원, 포항 펜타시티로 이전](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdndTcEhyc1Q1TkgzQXE3RTFwRWo1dU5PejN2dmNDcWJuMV9kR3BqQ0dVOGZXTm5ramlCOWtoX19fcGhnV0U1NEE5MEdzNFpuV1ZwZWJIdU5CRkpnQVN0XzhkckpaNUI3VDhrMGVMQ05xWm5QS2hEQzJCRmZlOURYag?oc=5)
-  <small>Tbc\.co\.kr · 15:51</small>
-- [오늘의 로봇 기업 주식 시세(2026-12-17)](https://www.irobotnews.com/news/articleView.html?idxno=50160)
-  <small>로봇신문 · 15:39</small>
+- [\[영상\] 자율주행 택시부터 생활 로봇까지…대한민국 최초 ‘AI 도시’ 원주가 달라진다](https://www.kwnews.co.kr/article/20261218500003)
+  <small>강원일보 · 06:26</small>
+- [빅웨이브로보틱스, 한 달 새 150% 뛰고도 저평가?…삼성 로봇 타고 성장 가속화](https://www.ekn.kr/web/view.php?key=20261217024104777)
+  <small>에너지경제신문 · 05:03</small>
+- [컨테이너에서 ‘로봇 관절’까지 … 현대모비스 50년의 대변신](https://www.mk.co.kr/news/business/12237017)
+  <small>매일경제 · 05:00</small>
+- [\[제6회 국방로봇학회 학술대회\] 최우수논문상에 'LIG D\&A 박근필, 김주영 팀'](https://www.irobotnews.com/news/articleView.html?idxno=50174)
+  <small>로봇신문 · 04:36</small>
+- [\[제6회 국방로봇학회 학술대회\] 기조강연-조규진 서울대 교수, “피지컬 AI 시대 로봇 경쟁력, 현장·사람·제도가 돌리는 플라이휠에서 나온다”](https://www.irobotnews.com/news/articleView.html?idxno=50173)
+  <small>로봇신문 · 03:15</small>
 
 :::
