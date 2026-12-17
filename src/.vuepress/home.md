@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 17일(목)에 나온 기사 45건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-17.md)
+2026년 12월 17일(목)에 나온 기사 96건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-17.md)
 
 ::: v-pre
 
-- [소비자의 선택을 AI가 좌우하는 시대…세일즈포스, 에이전틱 AI로 마케팅 산업 재편 나서](https://www.aitimes.kr/news/articleView.html?idxno=43279)
-  <small>인공지능신문 · 11:46</small>
-- [AI 데이터센터, 구리선에서 빛으로…ST마이크로, AWS와 수십억 달러 규모 레이저 공급 계약](https://www.aitimes.kr/news/articleView.html?idxno=43278)
-  <small>인공지능신문 · 11:32</small>
-- [인간보다 빠르고 집요한 AI 해커의 등장…유럽연합, 사이버 방어체계에 비상 경고](https://www.aitimes.kr/news/articleView.html?idxno=43277)
-  <small>인공지능신문 · 11:19</small>
-- [오픈AI, 내년 봄 상장 추진\.\.\.은행들은 추가 대출에 난색](https://www.aitimes.com/news/articleView.html?idxno=218539)
-  <small>AI타임스 · 11:17</small>
-- [래블업, '토큰 팩토리 스위트' 출시\.\.\."토큰 생산·판매 전 과정 지원"](https://www.aitimes.com/news/articleView.html?idxno=218535)
-  <small>AI타임스 · 11:14</small>
+- [AI가 풀어낸 수학 난제\.\.\.MIT는 증명 검증·타오는 해설 논문 공개](https://www.aitimes.com/news/articleView.html?idxno=218577)
+  <small>AI타임스 · 16:35</small>
+- [올해 포항 10대 뉴스 1위 \`인공지능 데이터센터 착공\`](https://www.imaeil.com/page/view/2026121714280938032)
+  <small>매일신문 · 16:34</small>
+- [티머니모빌리티 "PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어"](https://www.aitimes.com/news/articleView.html?idxno=218574)
+  <small>AI타임스 · 16:19</small>
+- [GPT-6\.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정](https://www.aitimes.com/news/articleView.html?idxno=218573)
+  <small>AI타임스 · 16:18</small>
+- [안민석 교육감 "인공지능 시대, 정답 찍는 교육 끝내야…사교육 의존 구조 깰 것"](https://www.hankyung.com/article/2026121754771)
+  <small>한국경제 · 16:09</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 17일(목)에 나온 기사 24건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-17.md)
+2026년 12월 17일(목)에 나온 기사 55건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-17.md)
 
 ::: v-pre
 
-- [한국로봇융합연구원본원, 포항 펜타시티에새로 짓는다…4개 기관 업무협약](https://www.dailydgnews.com/news/article.html?no=272792)
-  <small>데일리대구경북뉴스 · 11:37</small>
-- [한국로봇융합연구원 본원 신축 이전…로봇산업 거점 조성](https://www.yna.co.kr/view/AKR20261217089500053)
-  <small>연합뉴스 · 11:31</small>
-- [경북도, 포항 로봇산업 거점으로 육성한다\!](https://www.dailydgnews.com/news/article.html?no=272770)
-  <small>데일리대구경북뉴스 · 11:28</small>
-- [버넥트, 서울 화재순찰로봇 공급 계약…"AI 로봇 전통시장 불씨 찾는다"](https://www.mt.co.kr/stock/2026/12/17/2026121709250588617)
-  <small>머니투데이 · 10:37</small>
-- [로봇이 라켓 든다…창립 100주년 국제탁구연맹의 '파격 실험'](https://www.yna.co.kr/view/AKR20261217070700007)
-  <small>연합뉴스 · 10:29</small>
+- [HL그룹, 섀시 기술로 로봇·드론까지…CES서 새 비전 공개](https://www.m-i.kr/news/articleView.html?idxno=2032500)
+  <small>매일일보 · 16:14</small>
+- [앤트로픽·Arm, AI 하드웨어 연결 표준 개발\.\.\.로봇·공장 설비로 확대](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fdXhHN1Z4Z1VhSk5nSk9XeHNDcWtCdFdsRHFUTUdBS1ZVOFQ3UkNNZUlJbmhlSjJfSGd0NjluOGwzQndORnlweHh3R0JzVXBXOFZ1aVlSSVZNUjJwOVRiaUluWkthNG9WSHc?oc=5)
+  <small>AI타임스 · 16:02</small>
+- [자동차 전문 견적, 가격비교 NO\.1 플랫폼](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvZGU4VlZZTy1qZVp6eDNneWs0eDNEU0puOXhkUjNqMXpFZ1VaekZCaDVBQ1Rtd3M4elluRG4yc3lwLWZ5VGJBWXNmc3M?oc=5)
+  <small>다나와 자동차 · 15:56</small>
+- [한국로봇융합연구원 본원, 포항 펜타시티로 이전](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdndTcEhyc1Q1TkgzQXE3RTFwRWo1dU5PejN2dmNDcWJuMV9kR3BqQ0dVOGZXTm5ramlCOWtoX19fcGhnV0U1NEE5MEdzNFpuV1ZwZWJIdU5CRkpnQVN0XzhkckpaNUI3VDhrMGVMQ05xWm5QS2hEQzJCRmZlOURYag?oc=5)
+  <small>Tbc\.co\.kr · 15:51</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-17)](https://www.irobotnews.com/news/articleView.html?idxno=50160)
+  <small>로봇신문 · 15:39</small>
 
 :::
