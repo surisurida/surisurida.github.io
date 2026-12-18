@@ -2,38 +2,34 @@
 
 ## AI 뉴스
 
-2026년 12월 18일(금)에 나온 기사 99건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-18.md)
+2026년 12월 19일(토)에 나온 기사 6건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-19.md)
 
 ::: v-pre
 
-- [미스트랄, 오픈 모델 글로벌 3위로 도약\.\.\.딥시크와 1점 차](https://www.aitimes.com/news/articleView.html?idxno=218599)
-  <small>AI타임스 · 16:47</small>
-- [구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측\.\.\.수주 걸리던 분석도 수분 만에](https://www.aitimes.com/news/articleView.html?idxno=218603)
-  <small>AI타임스 · 16:38</small>
-- [싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개](https://www.aitimes.com/news/articleView.html?idxno=218626)
-  <small>AI타임스 · 16:31</small>
-- [오픈AI, 첫 AI 스피커 출시 내년 3\~4월로 연기\.\.\.기업용 기능도 추진](https://www.aitimes.com/news/articleView.html?idxno=218614)
-  <small>AI타임스 · 16:22</small>
-- [해경청, 해양사고 대응 혁신 나선다\.\.\. 인공지능 기반 해상 긴급신고 시스템 핵심 기능 구현](https://www.ikbn.news/news/article.html?no=219000)
-  <small>한국방송뉴스 · 16:22</small>
+- [구글, '제미나이 헬륨' 출시\.\.\.오퍼스 5\.5와 동급 성능에 비용은 3분의 1](https://www.aitimes.com/news/articleView.html?idxno=218629)
+  <small>AI타임스 · 06:07</small>
+- [Anthropic wants to pace AI development\. Wall Street is betting on acceleration\.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+  <small>TechCrunch · 05:48</small>
+- [Drone swarm talks like dolphins to hide military comms while hunting subs](https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/)
+  <small>Ars Technica · 02:59</small>
+- [Anthropic wants to solve biology\. It needs scientists’ help\.](https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/)
+  <small>Ars Technica · 02:00</small>
+- [Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)
+  <small>Ars Technica · 01:33</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 18일(금)에 나온 기사 58건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-18.md)
+2026년 12월 19일(토)에 나온 기사 3건 중 최근 3건입니다. [전체 보기](/news/robot/2026-12-19.md)
 
 ::: v-pre
 
-- [엔씽-비앤비스틸 ,수직농장에 로봇 자동화 입힌다](https://www.irobotnews.com/news/articleView.html?idxno=50188)
-  <small>로봇신문 · 16:33</small>
-- [로봇융합硏, 포항 펜타시티로 본원 이전 추진](https://www.snmnews.com/news/articleView.html?idxno=578932)
-  <small>철강금속신문 · 16:22</small>
-- ['스스로 길을 찾는 항공로봇', 익산에서 날아오른다](https://www.yna.co.kr/view/RPR20261218003900353)
-  <small>연합뉴스 · 15:49</small>
-- [주간 로봇 기업 주가 동향(12\/14 \~ 12\/18)](https://www.irobotnews.com/news/articleView.html?idxno=50187)
-  <small>로봇신문 · 15:38</small>
-- [오늘의 로봇 기업 주식 시세(2026-12-18)](https://www.irobotnews.com/news/articleView.html?idxno=50186)
-  <small>로봇신문 · 15:38</small>
+- [Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)
+  <small>The Robot Report · 05:44</small>
+- [UL Solutions, LG전자 로봇용 AI 소프트웨어 첫 안전 인증](https://elec4.co.kr/contents/article_detail?article_idx=39020)
+  <small>elec4 · 02:35</small>
+- [Congratulations to the IEEE RAS Humanoids 2026 award winners](https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/)
+  <small>Robohub · 01:55</small>
 
 :::
