@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 19일(토)에 나온 기사 27건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-19.md)
+2026년 12월 19일(토)에 나온 기사 34건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-19.md)
 
 ::: v-pre
 
-- [오픈AI도 보고 듣고 말하는 AI 출시\.\.\.구글과 '실시간 AI 비서' 경쟁](https://www.aitimes.com/news/articleView.html?idxno=218637)
-  <small>AI타임스 · 11:46</small>
-- [인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수](https://www.aitimes.kr/news/articleView.html?idxno=43318)
-  <small>인공지능신문 · 11:43</small>
-- [구글서도 AI 안전 문제로 잇단 사임\.\.\."AI판 체르노빌" 경고](https://www.aitimes.com/news/articleView.html?idxno=218635)
-  <small>AI타임스 · 11:26</small>
-- [보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1\.2 공개](https://www.aitimes.kr/news/articleView.html?idxno=43317)
-  <small>인공지능신문 · 11:20</small>
-- [알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파](https://www.aitimes.kr/news/articleView.html?idxno=43316)
-  <small>인공지능신문 · 11:03</small>
+- [앤트로픽, 상장 한달 만에 시총 2조달러 돌파\.\.\.주가 저점서 두 배로](https://www.aitimes.com/news/articleView.html?idxno=218639)
+  <small>AI타임스 · 16:29</small>
+- [오픈AI "연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해"](https://www.aitimes.com/news/articleView.html?idxno=218630)
+  <small>AI타임스 · 16:12</small>
+- [AI로 3000년 전 서사시 복원\.\.\.수호신이 조국 파괴 명령한 구절 발견](https://www.aitimes.com/news/articleView.html?idxno=218636)
+  <small>AI타임스 · 15:13</small>
+- [부산시, 해운대수목원 파크골프장 대상 인공지능 음성·채팅 예약 서비스 시범 운영](https://www.ecofocus.co.kr/news/article.html?no=74425)
+  <small>환경포커스 · 14:06</small>
+- [목포시, ‘AI 메타버스센터 인공지능 교육 성과발표회’ 개최 \> 뉴스](https://www.thekorea.kr/news/578653)
+  <small>더코리아 · 12:27</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 19일(토)에 나온 기사 6건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-19.md)
+2026년 12월 19일(토)에 나온 기사 10건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-19.md)
 
 ::: v-pre
 
+- [일식부터 쓰러진 로봇까지…사진 15장으로 돌아보는 2026년](https://www.bbc.com/korean/articles/c64gnnjryww3o)
+  <small>BBC · 13:53</small>
+- [中 로봇 97% 독주에 흔들린 수익성…2027년 美 반격 열쇠는 'AI·현장 검증'](https://www.g-enews.com/article/World/2026/12/2026121912561293682bd56fbc3c_1)
+  <small>글로벌이코노믹 · 13:08</small>
+- [\[부고\] 메타클 오상규 대표 모친상](https://www.irobotnews.com/news/articleView.html?idxno=50194)
+  <small>로봇신문 · 12:44</small>
+- [춤추는 로봇에 오목 대결까지…ACC서 만나는 미래 기술](https://www.gjdream.com/news/articleView.html?idxno=675262)
+  <small>광주드림 · 12:19</small>
 - [폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ \[이주의 Bull 기둥\]](https://stock.mk.co.kr/news/view/1220539)
   <small>매일경제 마켓 · 11:39</small>
-- [\[사이언스영상\] 젓가락질부터 부침개까지…요리하는 로봇 등장](https://www.dongascience.com/ko/news/81469)
-  <small>DongA Science · 08:00</small>
-- ["로봇도 결국 에이전트 사회 일원… 공존 방식 고민해야"](https://www.ddaily.co.kr/page/view/2026121816193768807)
-  <small>디지털데일리 · 06:00</small>
-- [Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)
-  <small>The Robot Report · 05:44</small>
-- [UL Solutions, LG전자 로봇용 AI 소프트웨어 첫 안전 인증](https://elec4.co.kr/contents/article_detail?article_idx=39020)
-  <small>elec4 · 02:35</small>
 
 :::
