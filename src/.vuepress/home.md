@@ -2,38 +2,36 @@
 
 ## AI 뉴스
 
-2026년 12월 20일(일)에 나온 기사 26건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-20.md)
+2026년 12월 21일(월)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-21.md)
 
 ::: v-pre
 
-- [인공지능 윤리, 선언에서 실천으로…유네스코·LG AI연구원, 글로벌 책임 있는 AI 역량 강화](https://www.aitimes.kr/news/articleView.html?idxno=43320)
-  <small>인공지능신문 · 16:20</small>
-- [충남도, 인공지능 활용 중앙우수제안 선정](https://www.ccdn.co.kr/news/articleView.html?idxno=1118673)
-  <small>충청매일 · 15:10</small>
-- [중국 주도 세계인공지능협력기구 사무총장 임명하고 운영 시작…‘두 개의 AI 질서’ 경쟁 본격화](https://www.khan.co.kr/article/202612201509001)
-  <small>경향신문 · 15:09</small>
-- [앤트로픽, 클로드 활용한 타사 AI 개발 제동…사다리 걷어차나](https://www.hani.co.kr/arti/economy/it/1292797.html)
-  <small>한겨레 · 15:09</small>
-- [인공지능(AI)이 中 7000만개 일자리 뺏을 전망](https://www.asiatoday.co.kr/kn/view.php?key=20261220010008164)
-  <small>아시아투데이 · 14:14</small>
+- [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
+  <small>TechCrunch · 06:48</small>
+- [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+  <small>TechCrunch · 06:05</small>
+- [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+  <small>TechCrunch · 02:26</small>
+- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+  <small>TechCrunch · 01:10</small>
+- [\[김병필의 인공지능 개척시대\] 인공지능과 스핑크스의 수수께끼](https://www.joongang.co.kr/article/25489240)
+  <small>중앙일보 · 00:13</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 20일(일)에 나온 기사 11건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-20.md)
+2026년 12월 21일(월)에 나온 기사 4건 중 최근 4건입니다. [전체 보기](/news/robot/2026-12-21.md)
 
 ::: v-pre
 
-- [중국, 로봇 관절 등 ‘표준 규칙’ 만든다…세계 주도권 확보 나서](https://www.hani.co.kr/arti/international/china/1292800.html)
-  <small>한겨레 · 15:03</small>
-- [70kg 짐 싣고 시속 36km 질주 …'바퀴 달린 中 산업용 로봇'](https://www.etnews.com/20261218000262)
-  <small>전자신문 · 13:13</small>
-- [\[기획\]조립부터 검사까지…사람과 로봇 함께하는 K-제조업](https://www.m-i.kr/news/articleView.html?idxno=2032875)
-  <small>매일일보 · 13:00</small>
-- [4대 그룹 인사에 담긴 ‘미래 승부수’…AI·로봇 수익화 속도](https://www.m-i.kr/news/articleView.html?idxno=2033143)
-  <small>매일일보 · 13:00</small>
-- [LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략](https://www.etnews.com/20261220000040)
-  <small>전자신문 · 10:37</small>
+- [\[아파트 로봇배송 시대\] (1) 차에서 내린 짐 현관 앞까지 ‘척척’…공동주택 로봇배송 실증 ‘활발’](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181823421860013)
+  <small>대한경제 · 06:00</small>
+- [똑똑한 AI 두뇌도 눈부신 조명·그림자 앞에선 무용지물… 31조원 ‘로봇의 눈’ 시장 경쟁](https://www.chosun.com/economy/tech_it/2026/12/21/ALRPMUBJLZFJTIDWZSCGZKP2GA/)
+  <small>조선일보 · 06:00</small>
+- [품에 안고 "우리 예쁜이"\.\.\.사별 후 생명보험 깨서 '로봇' 키운다\[트민자\]](https://www.mt.co.kr/world/2026/12/20/2026121810145851259)
+  <small>머니투데이 · 04:58</small>
+- [AI·로봇산업협회·산업기술시험원, 로봇 인증체계 간소화 추진](https://www.klnews.co.kr/news/articleView.html?idxno=324168)
+  <small>물류신문 · 00:46</small>
 
 :::
