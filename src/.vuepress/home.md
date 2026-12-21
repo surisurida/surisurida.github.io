@@ -2,38 +2,36 @@
 
 ## AI 뉴스
 
-2026년 12월 21일(월)에 나온 기사 69건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-21.md)
+2026년 12월 22일(화)에 나온 기사 19건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-22.md)
 
 ::: v-pre
 
-- [머스크, 80조에 커서 인수했지만\.\.\.그록 사용 비중 석 달 만에 반토막](https://www.aitimes.com/news/articleView.html?idxno=218712)
-  <small>AI타임스 · 16:47</small>
-- [AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증](https://www.aitimes.com/news/articleView.html?idxno=218711)
-  <small>AI타임스 · 16:23</small>
-- [정부, 사이버침해 대응 TF 출범\.\.\.국가핵심기술 보유기업 집중 점검](https://www.aitimes.com/news/articleView.html?idxno=218716)
-  <small>AI타임스 · 16:22</small>
-- [해커 잡으려 만든 AI '아텍스'\.\.\.전 세계 해커들의 무기로 돌변](https://www.aitimes.com/news/articleView.html?idxno=218720)
-  <small>AI타임스 · 16:18</small>
-- [내년 공공 SW·ICT장비 사업 7\.3조…AX 투자 확대에 22% 증가](https://www.aitimes.com/news/articleView.html?idxno=218710)
-  <small>AI타임스 · 15:51</small>
+- [Vibe coders take on Strava's \$80 "Year in Sport" paywall](https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/)
+  <small>Ars Technica · 06:44</small>
+- [한권 의원, 제주 인공지능 정책체계 전면 개편 인공지능 민주주의에 이어 행정·생활·산업 혁신 기반 마련](https://www.channeljeju.com/news/articleView.html?idxno=204011)
+  <small>채널제주 · 06:36</small>
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
+  <small>TechCrunch · 06:35</small>
+- [\[김대호 인물\] MS 나델라\.\.\. 인공지능 "방화범의 소화기"](https://www.g-enews.com/article/World/2026/12/202612210851382269906806b77b_1)
+  <small>글로벌이코노믹 · 06:20</small>
+- [When AI can outthink us, what still makes humans special?](https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/)
+  <small>Ars Technica · 06:08</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 21일(월)에 나온 기사 49건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-21.md)
+2026년 12월 22일(화)에 나온 기사 4건 중 최근 4건입니다. [전체 보기](/news/robot/2026-12-22.md)
 
 ::: v-pre
 
-- [씨메스로보틱스, 산업현장 AI 로봇 적용 성과 인정받아](https://www.m-i.kr/news/articleView.html?idxno=2033668)
-  <small>매일일보 · 16:09</small>
-- [이대서울병원, 국내 첫 어깨 인공관절 로봇수술](https://dailymedi.com/news/news_view.php?wr_id=943919)
-  <small>데일리메디 · 15:53</small>
-- [오늘의 로봇 기업 주식 시세(2026-12-21)](https://www.irobotnews.com/news/articleView.html?idxno=50217)
-  <small>로봇신문 · 15:41</small>
-- ["로봇이 인형 움직여도…새로운 동화 쓰는 건 결국 사람" \[인터뷰\]](https://www.hankyung.com/article/202612212415i)
-  <small>한국경제 · 15:23</small>
-- [로봇에 돈길 연 우리금융캐피탈·배구장서 어깨동무한 현대캐피탈 \[캐피탈 톡톡\]](https://www.m-i.kr/news/articleView.html?idxno=2033619)
-  <small>매일일보 · 15:02</small>
+- [아비만로보틱스, 'AI 제조 자동화' 확대…양팔 로봇·빈피킹 사업화 추진](https://www.etnews.com/20261221000161)
+  <small>전자신문 · 04:00</small>
+- [뉴빌리티, 美 대학 4곳서 로봇 배달 상용화](https://sports.khan.co.kr/article/202612220204003)
+  <small>스포츠경향 · 02:04</small>
+- [내년 운세, AI 역술·관상가에게 물어볼까… 로봇이 부적도 그려줘](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSnF4NjF2ZmFqTFdESTZScHNacEg0ak5tSHhSaERlU3Y1Mk1qZUVmV2l0RVpmenlabUtNa0dpZTNublQzQ1hteldlb2xXLUpyNDYxb1VKRk5uS2ZON3FZUFpwS0ViS0Q5eEp0QnhLRWl4NS1LR3NvSlhwUU1KVVR3Sm1HZ3R6SEdnUmxTZncxM3JLcW5N?oc=5)
+  <small>조선일보 · 00:40</small>
+- [(재)군포산업진흥원, ‘웨어러블 로봇 실증센터’ 1단계 성과공유회 개최 \> 뉴스](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZaVRWQmdweHZaNmh4UHF0TzBwRUQxbU8yMjZGVXg3REtwOElCVDkwRzAyeXFlUDlyX3ByWF9Wc3FlVTdteW0tYS1USQ?oc=5)
+  <small>더코리아 · 00:32</small>
 
 :::
