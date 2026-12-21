@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 21일(월)에 나온 기사 41건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-21.md)
+2026년 12월 21일(월)에 나온 기사 69건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-21.md)
 
 ::: v-pre
 
-- [美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위치 확인부터 제조장비까지 규제 확대](https://www.aitimes.kr/news/articleView.html?idxno=43335)
-  <small>인공지능신문 · 11:44</small>
-- [보이스루, AI 캐릭터챗 '매들랭' 한·일 동시 출시](https://www.aitimes.com/news/articleView.html?idxno=218673)
-  <small>AI타임스 · 11:44</small>
-- [코난테크놀로지, AI 검색용 1\.55B 경량 임베딩 모델 공개](https://www.aitimes.com/news/articleView.html?idxno=218672)
-  <small>AI타임스 · 11:43</small>
-- [기아도 CES 로봇 대전에 가세…삼성·LG와 'K-로봇' 무대 나선다](https://www.aitimes.com/news/articleView.html?idxno=218675)
-  <small>AI타임스 · 11:42</small>
-- [보건복지 현장의 인공지능(AI) 혁신 이끌 ‘보건복지 인공지능(AI)챔피언’ 223명 배출, 공공서비스 미래 연다](https://www.welfarenews.net/news/articleView.html?idxno=213660)
-  <small>웰페어뉴스 · 11:36</small>
+- [머스크, 80조에 커서 인수했지만\.\.\.그록 사용 비중 석 달 만에 반토막](https://www.aitimes.com/news/articleView.html?idxno=218712)
+  <small>AI타임스 · 16:47</small>
+- [AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증](https://www.aitimes.com/news/articleView.html?idxno=218711)
+  <small>AI타임스 · 16:23</small>
+- [정부, 사이버침해 대응 TF 출범\.\.\.국가핵심기술 보유기업 집중 점검](https://www.aitimes.com/news/articleView.html?idxno=218716)
+  <small>AI타임스 · 16:22</small>
+- [해커 잡으려 만든 AI '아텍스'\.\.\.전 세계 해커들의 무기로 돌변](https://www.aitimes.com/news/articleView.html?idxno=218720)
+  <small>AI타임스 · 16:18</small>
+- [내년 공공 SW·ICT장비 사업 7\.3조…AX 투자 확대에 22% 증가](https://www.aitimes.com/news/articleView.html?idxno=218710)
+  <small>AI타임스 · 15:51</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 21일(월)에 나온 기사 22건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-21.md)
+2026년 12월 21일(월)에 나온 기사 49건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-21.md)
 
 ::: v-pre
 
-- [뉴빌리티, 국내 기업 최초 美 대학 4곳서 로봇 배달 상용화… K-현장 기반 공간지능, 미국으로 확장](https://www.irobotnews.com/news/articleView.html?idxno=50212)
-  <small>로봇신문 · 11:37</small>
-- [CJ대한통운, 가상공간서 설비·인력·로봇 재현해 물류 최적화 추진](https://www.hellot.net/news/article.html?no=117312)
-  <small>헬로티 · 11:13</small>
-- [인천항만공사·인천대, 피지컬 인공지능 로봇 인재 양성 지원](https://news.kbs.co.kr/news/view.do?ncd=8744083)
-  <small>KBS 뉴스 · 11:13</small>
-- [고대 구로병원 로봇수술 7000례 달성](https://www.monews.co.kr/news/articleView.html?idxno=416601)
-  <small>메디칼업저버 · 10:35</small>
-- [\[기자수첩\] 드론·로봇개 심장 배터리…K방산 미래 먹거리](https://www.thelec.kr/news/articleView.html?idxno=67056)
-  <small>디일렉 · 10:24</small>
+- [씨메스로보틱스, 산업현장 AI 로봇 적용 성과 인정받아](https://www.m-i.kr/news/articleView.html?idxno=2033668)
+  <small>매일일보 · 16:09</small>
+- [이대서울병원, 국내 첫 어깨 인공관절 로봇수술](https://dailymedi.com/news/news_view.php?wr_id=943919)
+  <small>데일리메디 · 15:53</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-21)](https://www.irobotnews.com/news/articleView.html?idxno=50217)
+  <small>로봇신문 · 15:41</small>
+- ["로봇이 인형 움직여도…새로운 동화 쓰는 건 결국 사람" \[인터뷰\]](https://www.hankyung.com/article/202612212415i)
+  <small>한국경제 · 15:23</small>
+- [로봇에 돈길 연 우리금융캐피탈·배구장서 어깨동무한 현대캐피탈 \[캐피탈 톡톡\]](https://www.m-i.kr/news/articleView.html?idxno=2033619)
+  <small>매일일보 · 15:02</small>
 
 :::
