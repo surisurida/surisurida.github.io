@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 22일(화)에 나온 기사 57건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-22.md)
+2026년 12월 22일(화)에 나온 기사 104건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-22.md)
 
 ::: v-pre
 
-- [오픈AI, 보안 특화 'GPT-6\.2 사이버' 출시\.\.\.구글·앤트로픽 앞서](https://www.aitimes.com/news/articleView.html?idxno=218734)
-  <small>AI타임스 · 11:42</small>
-- [통신사와 손잡은 AI 비서 피클…KT·LG유플러스와 신사업 모색](https://www.hani.co.kr/arti/economy/it/1293101.html)
-  <small>한겨레 · 11:31</small>
-- [블랙스톤 투자 퓨트로닉, CES서 휴머노이드용 액추에이터 첫 공개](https://www.aitimes.com/news/articleView.html?idxno=218737)
-  <small>AI타임스 · 11:22</small>
-- [노태문 삼성전자 사장, 에이전틱 AI 시대 '신뢰와 선택권' 강조](https://www.aitimes.com/news/articleView.html?idxno=218733)
-  <small>AI타임스 · 11:21</small>
-- [LGU+, AI 비서 '피클' 연동 및 인프라 지원 추진](https://www.aitimes.com/news/articleView.html?idxno=218735)
-  <small>AI타임스 · 11:18</small>
+- [피클, 알토스벤처스 등서 투자 유치…누적 1000억원](https://www.aitimes.com/news/articleView.html?idxno=218765)
+  <small>AI타임스 · 16:33</small>
+- [피클, LGU+ 이어 KT와도 제휴\.\.\.통신사 협력 확대](https://www.aitimes.com/news/articleView.html?idxno=218764)
+  <small>AI타임스 · 16:33</small>
+- [성균관대, 인공지능학과 신설…사범대 학생부 100%로](https://www.hankyung.com/article/2026122245271)
+  <small>한국경제 · 16:15</small>
+- [철강·2차전지에 인공지능 입힌다…포항, 중장기 육성 청사진 마련](https://www.imaeil.com/page/view/2026122215452568761)
+  <small>매일신문 · 16:12</small>
+- [국립부경대, ‘인공지능의 발전과 시니어케어 산업’ 세미나 개최](https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261222.99099007392)
+  <small>국제신문 · 16:05</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 22일(화)에 나온 기사 18건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-22.md)
+2026년 12월 22일(화)에 나온 기사 33건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-22.md)
 
 ::: v-pre
 
-- ['순찰로봇·안전로봇 한자리에'…이티에듀, '청년 피지컬AI 일경험' 성과공유회 개최](https://www.etnews.com/20261222000200)
-  <small>전자신문 · 11:24</small>
-- [\[AW 2027 프리뷰\] 트윔, 로봇 인지·학습부터 통합 관제까지 하나로\.\.\.AI 머신비전 영역 확장](https://www.hellot.net/news/article.html?no=117338)
-  <small>헬로티 · 11:14</small>
-- [美 산업용 로봇 시장, 연평균 4\.3% 성장 전망… 한국산 상반기 수입 186% 급증](http://www.mtnews.net/news/articleView.html?idxno=26901)
-  <small>기계신문 · 11:02</small>
-- [퓨트로닉, CES 2027서 휴머노이드 로봇용 액추에이터 라인업 첫 공개](https://www.irobotnews.com/news/articleView.html?idxno=50227)
-  <small>로봇신문 · 10:35</small>
-- [로보락코리아, 서울 학생 로봇 대회 우수팀에 500만원 후원](https://www.etnews.com/20261222000087)
-  <small>전자신문 · 09:55</small>
+- [로보락코리아, 서울 학생 로봇대회 우수팀에 500만원…해외 대회 출전 지원](http://www.ekn.kr/web/view.php?key=20261222021356786)
+  <small>에너지경제신문 · 15:52</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-22)](https://www.irobotnews.com/news/articleView.html?idxno=50228)
+  <small>로봇신문 · 15:50</small>
+- [내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입](https://stock.mk.co.kr/news/view/1221990)
+  <small>매일경제 마켓 · 15:38</small>
+- [국산화된 온디바이스 AI 엣지 플랫폼, 4족보행 로봇을 '진화하는 피지컬 AI'로 전환한다](https://www.etnews.com/20261222000375)
+  <small>전자신문 · 15:31</small>
+- [조선소에도 부는 '로봇 구독' 바람…美 조선업계, 스마트 야드 전환 가속](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBodHBidEl4azFZMFhCWnhPMjFsYjh5RFVZQ2ZQeTkxRmJzaW0zZUdZajlzSzJVZTNNX1RPUGhrZnpHMExsWmljZ2NvTHZBU1RRb05Ob2NhQ2tJa29VY3c?oc=5)
+  <small>더구루 · 15:19</small>
 
 :::
