@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 23일(수)에 나온 기사 83건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-23.md)
+2026년 12월 24일(목)에 나온 기사 10건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-24.md)
 
 ::: v-pre
 
-- [피규어, 휴머노이드 400대 동시 학습 시설 공개\.\.\.5분마다 AI 업데이트](https://www.aitimes.com/news/articleView.html?idxno=218809)
-  <small>AI타임스 · 16:46</small>
-- [크릿벤처스, 올해 AI에 529억원 투자…전체의 72%](https://www.aitimes.com/news/articleView.html?idxno=218817)
-  <small>AI타임스 · 16:34</small>
-- [국립광주과학관, AI 경영시스템 국제표준 'ISO\/IEC 42001' 인증 취득](https://www.etnews.com/20261223000412)
-  <small>전자신문 · 16:21</small>
-- [클로드, 암흑물질 탐지기 설계 개선\.\.\.예상 비용 절반으로](https://www.aitimes.com/news/articleView.html?idxno=218811)
-  <small>AI타임스 · 16:18</small>
-- [충북대 산업인공지능연구센터 '산업인공지능트랙 이수증 수여식' 개최 … "AI 전문인재 양성에 앞장"](http://www.cbiz.kr/news/articleView.html?idxno=31607)
-  <small>충청비즈 · 16:16</small>
+- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+  <small>TechCrunch · 03:51</small>
+- ["Avoid Americanisms"\: Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/)
+  <small>Ars Technica · 03:30</small>
+- [Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)
+  <small>Ars Technica · 02:22</small>
+- [See the data behind our investigation of deaths at the border](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/)
+  <small>MIT Technology Review · 02:00</small>
+- [Federal surveillance video could reveal the truth about border deaths\. But local investigators don’t see it\.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/)
+  <small>MIT Technology Review · 02:00</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 23일(수)에 나온 기사 34건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-23.md)
+2026년 12월 24일(목)에 나온 기사 15건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-24.md)
 
 ::: v-pre
 
-- [사족보행로봇 마라톤 완주·국가 AI 전략…2026년 국내10대 과학기술 뉴스](https://www.dongascience.com/ko/news/81553)
-  <small>dongascience\.com · 16:26</small>
-- [스스로 판단하고 움직이는 로봇 구현… 대구대, 휴머노이드 로봇 지능 개발 추진](https://www.imaeil.com/page/view/2026122316161132416)
-  <small>매일신문 · 16:16</small>
-- [아이엘, 내년 1분기 가정용 휴머노이드 출시…로봇 서비스센터 구축](https://www.etnews.com/20261223000394)
-  <small>전자신문 · 16:00</small>
-- [\[기고\] 한국의 주차로봇, 세계 표준으로 만들자](https://www.etnews.com/20261223000140)
-  <small>전자신문 · 16:00</small>
-- [로봇기업 5곳, 대구에 1조2천억원 투자](https://www.imaeil.com/page/view/2026122315521135617)
-  <small>매일신문 · 15:52</small>
+- ["피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다" \[2027 증시를 묻다\]](https://www.hankyung.com/article/2026121142246)
+  <small>한국경제 · 06:30</small>
+- [브릴스, ‘2026 올해의 대한민국 로봇기업’ 선정··· 3년 연속 수상](https://www.irobotnews.com/news/articleView.html?idxno=50260)
+  <small>로봇신문 · 02:36</small>
+- [中 AI2로보틱스, HKC와 1000억 규모 공급 계약 체결](https://www.irobotnews.com/news/articleView.html?idxno=50251)
+  <small>로봇신문 · 01:59</small>
+- [中 휴머노이드 로봇 표준 '국제화' 추진 조직 출범](https://www.irobotnews.com/news/articleView.html?idxno=50250)
+  <small>로봇신문 · 01:57</small>
+- ["내년도 로봇 R\&D의 주요 방향은?"\.\.\. 박일우 로봇 PD, '올해의 대한민국 로봇 기업' 시상식에서 밝혀](https://www.irobotnews.com/news/articleView.html?idxno=50241)
+  <small>로봇신문 · 01:52</small>
 
 :::
