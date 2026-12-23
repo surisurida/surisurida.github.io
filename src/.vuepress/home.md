@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 23일(수)에 나온 기사 40건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-23.md)
+2026년 12월 23일(수)에 나온 기사 83건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-23.md)
 
 ::: v-pre
 
-- [인공지능 시대, 인간의 통제권은 어디까지 보장되는가…군사·공공 영역으로 확산되는 AI 거버넌스 논쟁](https://www.aitimes.kr/news/articleView.html?idxno=43386)
-  <small>인공지능신문 · 11:49</small>
-- [문샷AI, 비용 낮추고 실무 능력 높인 ‘키미 K3\.2 플래시’ 공개…100만 토큰 멀티모달 지원](https://www.aitimes.kr/news/articleView.html?idxno=43385)
-  <small>인공지능신문 · 11:36</small>
-- [LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시](https://www.aitimes.com/news/articleView.html?idxno=218773)
-  <small>AI타임스 · 11:34</small>
-- [오픈AI, 프런티어 AI 학습 과정서 최소 41차례 출력 중단…내부 연구 통제체계 공개](https://www.aitimes.kr/news/articleView.html?idxno=43384)
-  <small>인공지능신문 · 11:17</small>
-- [2027년 인공지능은 어디로 향하는가?…IBM, 글로벌 전문가들의 AI 전망 23선](https://www.aitimes.kr/news/articleView.html?idxno=43383)
-  <small>인공지능신문 · 11:03</small>
+- [피규어, 휴머노이드 400대 동시 학습 시설 공개\.\.\.5분마다 AI 업데이트](https://www.aitimes.com/news/articleView.html?idxno=218809)
+  <small>AI타임스 · 16:46</small>
+- [크릿벤처스, 올해 AI에 529억원 투자…전체의 72%](https://www.aitimes.com/news/articleView.html?idxno=218817)
+  <small>AI타임스 · 16:34</small>
+- [국립광주과학관, AI 경영시스템 국제표준 'ISO\/IEC 42001' 인증 취득](https://www.etnews.com/20261223000412)
+  <small>전자신문 · 16:21</small>
+- [클로드, 암흑물질 탐지기 설계 개선\.\.\.예상 비용 절반으로](https://www.aitimes.com/news/articleView.html?idxno=218811)
+  <small>AI타임스 · 16:18</small>
+- [충북대 산업인공지능연구센터 '산업인공지능트랙 이수증 수여식' 개최 … "AI 전문인재 양성에 앞장"](http://www.cbiz.kr/news/articleView.html?idxno=31607)
+  <small>충청비즈 · 16:16</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 23일(수)에 나온 기사 14건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-23.md)
+2026년 12월 23일(수)에 나온 기사 34건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-23.md)
 
 ::: v-pre
 
-- ['로봇 기술력 UP' 시스윈로보틱스, 자율주행 특허 잇단 획득](https://www.etnews.com/20261223000232)
-  <small>전자신문 · 11:43</small>
-- [中, 휴머노이드 로봇 개발 박차…'표준화' 조직 신설](https://www.yna.co.kr/view/AKR20261223081900009)
-  <small>연합뉴스 · 11:37</small>
-- [커피 로봇 만들던 엑스와이지, 내년 휴머노이드 판매 본격화](https://platum.kr/archives/301998)
-  <small>플래텀(Platum) · 11:29</small>
-- [광운대-BBQ, 국제 청소년 로봇대회 후원 및 AI·로봇 산학협력 추진](https://www.kyosu.net/news/articleView.html?idxno=214128)
-  <small>교수신문 · 11:11</small>
-- [BBQ, 광운대와 AI·로봇 기술 공동 연구…외식 전문 인재 양성](https://stock.mk.co.kr/news/view/1222597)
-  <small>매일경제 마켓 · 11:02</small>
+- [사족보행로봇 마라톤 완주·국가 AI 전략…2026년 국내10대 과학기술 뉴스](https://www.dongascience.com/ko/news/81553)
+  <small>dongascience\.com · 16:26</small>
+- [스스로 판단하고 움직이는 로봇 구현… 대구대, 휴머노이드 로봇 지능 개발 추진](https://www.imaeil.com/page/view/2026122316161132416)
+  <small>매일신문 · 16:16</small>
+- [아이엘, 내년 1분기 가정용 휴머노이드 출시…로봇 서비스센터 구축](https://www.etnews.com/20261223000394)
+  <small>전자신문 · 16:00</small>
+- [\[기고\] 한국의 주차로봇, 세계 표준으로 만들자](https://www.etnews.com/20261223000140)
+  <small>전자신문 · 16:00</small>
+- [로봇기업 5곳, 대구에 1조2천억원 투자](https://www.imaeil.com/page/view/2026122315521135617)
+  <small>매일신문 · 15:52</small>
 
 :::
