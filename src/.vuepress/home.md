@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 24일(목)에 나온 기사 35건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-24.md)
+2026년 12월 24일(목)에 나온 기사 68건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-24.md)
 
 ::: v-pre
 
-- [카카오맵, 서울 버스 위치 초 단위로 제공…내년 1월 4일까지 시범 운영](https://www.aitimes.kr/news/articleView.html?idxno=43408)
-  <small>인공지능신문 · 11:29</small>
-- [서울시, 청년 50만 명에 고성능 생성형 AI 1년간 무료 제공…내년 1월 4일부터 신청](https://www.aitimes.kr/news/articleView.html?idxno=43407)
-  <small>인공지능신문 · 11:25</small>
-- [SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개](https://www.aitimes.com/news/articleView.html?idxno=218826)
-  <small>AI타임스 · 11:23</small>
-- [국방부 ‘미래전 TF’ 구성 추진…인공지능·드론 전쟁 대비](https://www.spnews.co.kr/news/articleView.html?idxno=113833)
-  <small>SPN 서울평양뉴스 · 11:22</small>
-- [제논, 24일 코스닥 상장\.\.\."실적과 수익으로 AI 경쟁력 입증할 것"](https://www.aitimes.com/news/articleView.html?idxno=218825)
-  <small>AI타임스 · 11:22</small>
+- [월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성\.\.\.텐센트도 가세](https://www.aitimes.com/news/articleView.html?idxno=218851)
+  <small>AI타임스 · 16:34</small>
+- [숭실대 박찬준 교수 논문, 인공지능 다루는 3개 국제학술대회에 채택](https://www.khan.co.kr/article/202612241629001)
+  <small>경향신문 · 16:29</small>
+- [오픈AI, 금융용 챗GPT에 'GPT-6\.3 아스트라' 적용\.\.\.MS 오피스 연동 강화](https://www.aitimes.com/news/articleView.html?idxno=218843)
+  <small>AI타임스 · 16:25</small>
+- [앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고\.\.\.25% 수정](https://www.aitimes.com/news/articleView.html?idxno=218850)
+  <small>AI타임스 · 16:14</small>
+- [국민 절반이 생성형 AI 쓰는 중국… 첫 '인공지능법' 나온다](https://www.hankookilbo.com/news/article/A2026122409310005030)
+  <small>한국일보 · 16:12</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 24일(목)에 나온 기사 25건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-24.md)
+2026년 12월 24일(목)에 나온 기사 37건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-24.md)
 
 ::: v-pre
 
-- [가스안전공사, 고위험 용기 운반 로봇 실증…AI 안전관리·산업 적용 가능성 점검](https://www.energydaily.co.kr/news/articleView.html?idxno=206507)
-  <small>에너지데일리 · 10:27</small>
-- [테슬라, 獨 공작기계사 EMAG 자산 인수 승인…로봇 부품 내재화 속도](https://www.etnews.com/20261224000033)
-  <small>전자신문 · 10:01</small>
-- [400대 로봇의 흑백요리사?‥'스카이넷' "공포 느낀다"](https://imnews.imbc.com/news/2026/world/article/10002873_36925.html)
-  <small>MBC 뉴스 · 09:13</small>
-- [LSK아이로봇, 시험 부정행위 탐지 AI 개발](https://www.newspim.com/news/view/20261224000188)
-  <small>뉴스핌 · 09:13</small>
-- [중국 1만1000대, 한국 140대…대구경북서 AI 로봇산업 반격 나선다](https://www.kbmaeil.com/article/20261224500038)
-  <small>경북매일 · 09:12</small>
+- [주간 로봇 기업 주가 동향(12\/21 \~ 12\/24)](https://www.irobotnews.com/news/articleView.html?idxno=50264)
+  <small>로봇신문 · 15:39</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-24)](https://www.irobotnews.com/news/articleView.html?idxno=50263)
+  <small>로봇신문 · 15:39</small>
+- [에브리봇, 내년 AI 로봇 상용화 본격화](https://www.newspim.com/news/view/20261224000736)
+  <small>뉴스핌 · 14:33</small>
+- [탁자 앞뒤 구분 필요없다 이해하는 AI…물류로봇 활용 기대](https://www.dongascience.com/ko/news/81567)
+  <small>DongA Science · 13:45</small>
+- [대구시, 피지컬 AI·휴머노이드 로봇 거점으로 도약…정부·기업·대학 손잡고 본격 육성](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241040031270741)
+  <small>대한경제 · 13:14</small>
 
 :::
