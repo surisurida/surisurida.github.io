@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 24일(목)에 나온 기사 10건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-24.md)
+2026년 12월 24일(목)에 나온 기사 35건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-24.md)
 
 ::: v-pre
 
-- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
-  <small>TechCrunch · 03:51</small>
-- ["Avoid Americanisms"\: Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/)
-  <small>Ars Technica · 03:30</small>
-- [Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)
-  <small>Ars Technica · 02:22</small>
-- [See the data behind our investigation of deaths at the border](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/)
-  <small>MIT Technology Review · 02:00</small>
-- [Federal surveillance video could reveal the truth about border deaths\. But local investigators don’t see it\.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/)
-  <small>MIT Technology Review · 02:00</small>
+- [카카오맵, 서울 버스 위치 초 단위로 제공…내년 1월 4일까지 시범 운영](https://www.aitimes.kr/news/articleView.html?idxno=43408)
+  <small>인공지능신문 · 11:29</small>
+- [서울시, 청년 50만 명에 고성능 생성형 AI 1년간 무료 제공…내년 1월 4일부터 신청](https://www.aitimes.kr/news/articleView.html?idxno=43407)
+  <small>인공지능신문 · 11:25</small>
+- [SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개](https://www.aitimes.com/news/articleView.html?idxno=218826)
+  <small>AI타임스 · 11:23</small>
+- [국방부 ‘미래전 TF’ 구성 추진…인공지능·드론 전쟁 대비](https://www.spnews.co.kr/news/articleView.html?idxno=113833)
+  <small>SPN 서울평양뉴스 · 11:22</small>
+- [제논, 24일 코스닥 상장\.\.\."실적과 수익으로 AI 경쟁력 입증할 것"](https://www.aitimes.com/news/articleView.html?idxno=218825)
+  <small>AI타임스 · 11:22</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 24일(목)에 나온 기사 15건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-24.md)
+2026년 12월 24일(목)에 나온 기사 25건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-24.md)
 
 ::: v-pre
 
-- ["피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다" \[2027 증시를 묻다\]](https://www.hankyung.com/article/2026121142246)
-  <small>한국경제 · 06:30</small>
-- [브릴스, ‘2026 올해의 대한민국 로봇기업’ 선정··· 3년 연속 수상](https://www.irobotnews.com/news/articleView.html?idxno=50260)
-  <small>로봇신문 · 02:36</small>
-- [中 AI2로보틱스, HKC와 1000억 규모 공급 계약 체결](https://www.irobotnews.com/news/articleView.html?idxno=50251)
-  <small>로봇신문 · 01:59</small>
-- [中 휴머노이드 로봇 표준 '국제화' 추진 조직 출범](https://www.irobotnews.com/news/articleView.html?idxno=50250)
-  <small>로봇신문 · 01:57</small>
-- ["내년도 로봇 R\&D의 주요 방향은?"\.\.\. 박일우 로봇 PD, '올해의 대한민국 로봇 기업' 시상식에서 밝혀](https://www.irobotnews.com/news/articleView.html?idxno=50241)
-  <small>로봇신문 · 01:52</small>
+- [가스안전공사, 고위험 용기 운반 로봇 실증…AI 안전관리·산업 적용 가능성 점검](https://www.energydaily.co.kr/news/articleView.html?idxno=206507)
+  <small>에너지데일리 · 10:27</small>
+- [테슬라, 獨 공작기계사 EMAG 자산 인수 승인…로봇 부품 내재화 속도](https://www.etnews.com/20261224000033)
+  <small>전자신문 · 10:01</small>
+- [400대 로봇의 흑백요리사?‥'스카이넷' "공포 느낀다"](https://imnews.imbc.com/news/2026/world/article/10002873_36925.html)
+  <small>MBC 뉴스 · 09:13</small>
+- [LSK아이로봇, 시험 부정행위 탐지 AI 개발](https://www.newspim.com/news/view/20261224000188)
+  <small>뉴스핌 · 09:13</small>
+- [중국 1만1000대, 한국 140대…대구경북서 AI 로봇산업 반격 나선다](https://www.kbmaeil.com/article/20261224500038)
+  <small>경북매일 · 09:12</small>
 
 :::
