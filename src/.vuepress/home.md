@@ -2,38 +2,30 @@
 
 ## AI 뉴스
 
-2026년 12월 25일(금)에 나온 기사 32건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-25.md)
+2026년 12월 25일(금)에 나온 기사 43건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-25.md)
 
 ::: v-pre
 
-- [\[AI 이슈트렌드\] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목](https://www.aitimes.com/news/articleView.html?idxno=218854)
-  <small>AI타임스 · 16:15</small>
-- [클로드 코드, 실행 시간 95%는 대기\.\.\.메모리 최대 84% 절감 가능](https://www.aitimes.com/news/articleView.html?idxno=218860)
-  <small>AI타임스 · 16:09</small>
-- [애플, 맥북서 3초 만에 3D 객체 생성\.\.\.AI와 가상 공간 제작까지](https://www.aitimes.com/news/articleView.html?idxno=218868)
-  <small>AI타임스 · 15:45</small>
-- [\[주간 AI 브리핑\] 미·중 AI 반도체 패권 경쟁 격화…인공지능, 이제 산업 현장으로](https://www.gangneungnews.kr/news/articleView.html?idxno=71381)
-  <small>강릉뉴스 · 15:03</small>
-- [\[AI 시대\] 인공지능 시대, 우리는 무엇을 준비해야 하는가](https://www.gangneungnews.kr/news/articleView.html?idxno=71380)
-  <small>강릉뉴스 · 14:39</small>
+- [수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안 \> 뉴스](https://www.thekorea.kr/news/580424)
+  <small>더코리아 · 22:57</small>
+- [제186회 수원새빛포럼 강사 송길영 작가, “인공지능 시대에는 인간의 ‘수고’ 더 귀해진다” \> 뉴스](https://www.thekorea.kr/news/580342)
+  <small>더코리아 · 21:39</small>
+- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+  <small>The Verge · 21:00</small>
+- [아마존, 600억원 들인 '알트먼 영화' 배급 포기\.\.\.재시 CEO가 관람 후 논의](https://www.aitimes.com/news/articleView.html?idxno=218873)
+  <small>AI타임스 · 19:04</small>
+- [AI로 만든 전기안전 영상, 130만 뷰 돌파…공공홍보 새 가능성 열어](https://www.busan.com/view/busan/view.php?code=2026122518475095349)
+  <small>부산일보 · 18:51</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 25일(금)에 나온 기사 10건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-25.md)
+2026년 12월 26일(토)에 나온 기사 1건 중 최근 1건입니다. [전체 보기](/news/robot/2026-12-26.md)
 
 ::: v-pre
 
-- [로봇 손가락에 하루 새 20% 급등…울던 부품주의 반전](https://www.hankyung.com/article/202612240815i)
-  <small>한국경제 · 14:00</small>
-- [美 피규어 AI, 로봇 400대가 24시간 설거지하며 배우는 '더 루프' 공개](https://www.irobotnews.com/news/articleView.html?idxno=50279)
-  <small>로봇신문 · 12:50</small>
-- ['CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에서 양산·부품 공급망 경쟁으로 확산](https://www.irobotnews.com/news/articleView.html?idxno=50273)
-  <small>로봇신문 · 10:54</small>
-- [비에이치, 2027년 로봇 사업 본격화…삼성전자·북미 휴머노이드 고객 확보 기대](https://www.irobotnews.com/news/articleView.html?idxno=50272)
-  <small>로봇신문 · 10:19</small>
-- [\[로봇 온사이트\] '상용화' 시작된 휴머노이드, 2027년 경쟁 본격화](https://www.theguru.co.kr/news/article.html?no=111543)
-  <small>더구루 · 07:55</small>
+- [Video Friday\: Happy Robot Holidays 2026\!](https://spectrum.ieee.org/video-friday-christmas-robot-2026)
+  <small>IEEE Spectrum · 02:00</small>
 
 :::
