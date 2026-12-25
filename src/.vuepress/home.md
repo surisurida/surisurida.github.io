@@ -2,36 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 25일(금)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-25.md)
+2026년 12월 25일(금)에 나온 기사 23건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-25.md)
 
 ::: v-pre
 
-- [메타, 네덜란드서 스마트 안경 판매 금지\.\.\.사생활 침해 이유](https://www.aitimes.com/news/articleView.html?idxno=218856)
-  <small>AI타임스 · 06:12</small>
-- [트럼프, AI 칩 중국 수출 규제법 서명키로\.\.\.보복 경고에도 강행](https://www.aitimes.com/news/articleView.html?idxno=218855)
-  <small>AI타임스 · 05:52</small>
-- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
-  <small>The Verge · 03:00</small>
-- [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
-  <small>TechCrunch · 01:01</small>
-- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
-  <small>TechCrunch · 00:00</small>
+- [구글, 3D 디지털 휴먼 기술 오픈소스로 공개\.\.\.깃허브 인기 1위](https://www.aitimes.com/news/articleView.html?idxno=218865)
+  <small>AI타임스 · 11:47</small>
+- [AI 데이터 수집 급증…검색엔진 중심 인터넷 생태계 재편](https://www.sankyungtoday.com/news/articleView.html?idxno=65055)
+  <small>산경투데이 · 11:44</small>
+- [수원시 공공형어린이집연합회, 인공지능(AI)·환경교육 접목한 동화책 28점 전시 \> 뉴스](https://www.thekorea.kr/news/580136)
+  <small>더코리아 · 11:26</small>
+- [EU AI 과학자문단 "AI의 재귀적 자기개선 막을 국제 협약 필요"](https://www.aitimes.com/news/articleView.html?idxno=218867)
+  <small>AI타임스 · 11:23</small>
+- [코그니션, 아이폰·아이패드용 '데빈' 출시\.\.\.이동 중에도 코딩 작업 관리](https://www.aitimes.com/news/articleView.html?idxno=218862)
+  <small>AI타임스 · 10:54</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 25일(금)에 나온 기사 4건 중 최근 4건입니다. [전체 보기](/news/robot/2026-12-25.md)
+2026년 12월 25일(금)에 나온 기사 8건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-25.md)
 
 ::: v-pre
 
+- ['CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에서 양산·부품 공급망 경쟁으로 확산](https://www.irobotnews.com/news/articleView.html?idxno=50273)
+  <small>로봇신문 · 10:54</small>
+- [비에이치, 2027년 로봇 사업 본격화…삼성전자·북미 휴머노이드 고객 확보 기대](https://www.irobotnews.com/news/articleView.html?idxno=50272)
+  <small>로봇신문 · 10:19</small>
+- [\[로봇 온사이트\] '상용화' 시작된 휴머노이드, 2027년 경쟁 본격화](https://www.theguru.co.kr/news/article.html?no=111543)
+  <small>더구루 · 07:55</small>
+- [초음파 검사도 로봇이?…몸 위 움직이며 장기 살핀다](https://www.etnews.com/20261223000476)
+  <small>전자신문 · 06:00</small>
 - [22자유도 산업용 로봇핸드…2028년 상용화 목표](https://www.cartvnews.com/news/articleView.html?idxno=703118)
   <small>교통뉴스 · 02:00</small>
-- [세계 로봇 97% 장악한 中, 핵심기술 수출 막았다](https://www.chosun.com/economy/tech_it/2026/12/25/GP3VIASM7VBDXN4PZQL5SCTUKI/)
-  <small>조선일보 · 00:39</small>
-- [미노익 인텔리전스, 무명탈출 산업플랜트용 AI 오퍼레이터발표](https://www.irobotnews.com/news/articleView.html?idxno=50271)
-  <small>로봇신문 · 00:11</small>
-- [에프알티로보틱스, 12월 독일 수출 추진…북미 이어 유럽 시장 공략 본격화](https://www.irobotnews.com/news/articleView.html?idxno=50269)
-  <small>로봇신문 · 00:04</small>
 
 :::
