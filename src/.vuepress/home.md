@@ -2,36 +2,34 @@
 
 ## AI 뉴스
 
-2026년 12월 27일(일)에 나온 기사 4건 중 최근 4건입니다. [전체 보기](/news/ai/2026-12-27.md)
+2026년 12월 27일(일)에 나온 기사 13건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-27.md)
 
 ::: v-pre
 
-- [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
-  <small>TechCrunch · 06:30</small>
-- [\[인공지능 줌인\] 미국의 독점적 선두 경쟁 vs 중국의 보편적 확산…포스트-AI 시대의 승부수는?](https://www.wikileaks-kr.org/news/articleView.html?idxno=196670)
-  <small>위키리크스한국 · 06:07</small>
-- [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
-  <small>TechCrunch · 03:25</small>
-- [넷플릭스 보며 인스타에 AI까지…美성인 하루 '32시간' 산다](https://www.yna.co.kr/view/AKR20261227001200072)
-  <small>연합뉴스 · 01:09</small>
+- [일손 부족한 일본, 인공지능 도입 박차…"K기업에 진출 기회"](https://stock.mk.co.kr/news/view/1223888)
+  <small>매일경제 마켓 · 11:02</small>
+- [전북인공지능고 학생들, 원자력 발전 현장에서 에너지·안전 배워](https://www.domin.co.kr/news/articleView.html?idxno=1579952)
+  <small>전북도민일보 · 10:35</small>
+- [미공개 아이디어 겹친 메일…서울대 교수, 인공지능 '클로드' 사용 중단](https://www.tjb.co.kr/real-time-news/category/view/id/107693)
+  <small>티제이비 · 09:56</small>
+- [싱킹머신즈, AI 통제 이탈로 학습 중단\.\.\.스타트업서도 사고 잇따라](https://www.aitimes.com/news/articleView.html?idxno=218896)
+  <small>AI타임스 · 09:55</small>
+- [녹음·종이 고소장도 문자로…경찰 수사 돕는 인공지능 29일 가동](https://www.tjb.co.kr/news05/bodo/view/id/107692)
+  <small>티제이비 · 09:19</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 26일(토)에 나온 기사 10건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-26.md)
+2026년 12월 27일(일)에 나온 기사 3건 중 최근 3건입니다. [전체 보기](/news/robot/2026-12-27.md)
 
 ::: v-pre
 
-- [별풍선 터지면 춤추는 로봇…SOOP, 피지컬 AI로 방송 돕는다](https://www.yna.co.kr/view/AKR20261226045600017)
-  <small>연합뉴스 · 18:31</small>
-- [\[봇규의 헬로BOT\] 로봇, 현장 체질이야? \| 로봇의 시대인가, 로봇을 맞이하는 우리의 시대인가](https://www.hellot.net/news/article.html?no=117404)
-  <small>헬로티 · 13:18</small>
-- [\[봇규의 헬로BOT\] 로봇, 현장 체질이야? ⑥ \| 잘 키운 ‘로봇 생태계’ 하나, 열 가지 ‘초격차’ 로봇 기술 안 부럽다?](https://www.hellot.net/news/article.html?no=117411)
-  <small>헬로티 · 13:16</small>
-- [\[봇규의 헬로BOT\] 로봇, 현장 체질이야? ⑤ \| 로봇에게도 필요한 ‘브레이크’\.\.\.“AI가 내린 정답도 거부할 수 있어야”](https://www.hellot.net/news/article.html?no=117410)
-  <small>헬로티 · 13:16</small>
-- [\[봇규의 헬로BOT\] 로봇, 현장 체질이야? ④ \| AI의 정답에 ‘유통기한’이 있다?\.\.\.로봇은 타이밍 싸움](https://www.hellot.net/news/article.html?no=117409)
-  <small>헬로티 · 13:16</small>
+- [\[봇규가 간다\] 로봇, 씨앗을 찾아라 ⑥ \| 로봇 팔은 'A+', 로봇 다리도 'A+'\.\.\.그런데 로봇은 'F'?](https://www.hellot.net/news/article.html?no=117412)
+  <small>헬로티 · 10:30</small>
+- [반도체·전자도시 구미, AI·로봇으로 산업 대전환…제조산업 새 판 짠다](https://www.kbmaeil.com/article/20261227500110)
+  <small>경북매일 · 09:54</small>
+- [“퇴사할게요”…눈 치우라는 상사 명령에도 도망간 '로봇'](https://www.etnews.com/20261224000197)
+  <small>전자신문 · 09:30</small>
 
 :::
