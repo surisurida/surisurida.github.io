@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 27일(일)에 나온 기사 25건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-27.md)
+2026년 12월 28일(월)에 나온 기사 6건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-28.md)
 
 ::: v-pre
 
-- [하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판\.\.\."시간 낭비"](https://www.aitimes.com/news/articleView.html?idxno=218898)
-  <small>AI타임스 · 16:37</small>
-- [중국, 2027년 피지컬 AI 산업화 가속…휴머노이드부터 에이전트 인터넷까지 국가 역량 집중](https://www.aitimes.kr/news/articleView.html?idxno=43435)
-  <small>인공지능신문 · 16:21</small>
-- [테슬라, '그록' 음성 제어 FSD로 확대\.\.\.목적지 말하면 주행 시작](https://www.aitimes.com/news/articleView.html?idxno=218900)
-  <small>AI타임스 · 16:07</small>
-- [제주 특화산업 인공지능 전환·청년 일자리 창출](https://www.samdailbo.com/news/articleView.html?idxno=300364)
-  <small>삼다일보 · 15:54</small>
-- [중국, AI 학습·추론용 데이터 규정 마련 속도\.\.\.이용·보상 기준 구체화](https://www.aitimes.com/news/articleView.html?idxno=218897)
-  <small>AI타임스 · 15:24</small>
+- [AI의 빛과 그림자…혁명인가 위협인가](https://www.yonhapnewstv.co.kr/news/MYH20261228053026CmP)
+  <small>연합뉴스TV · 05:30</small>
+- [해커 손에 들어간 인공지능, 빨라진 건 속도일 뿐 수법은 그대로였다](https://www.g-enews.com/article/World/2026/12/202612271656485399fda4f5ab74_1)
+  <small>글로벌이코노믹 · 05:00</small>
+- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+  <small>TechCrunch · 04:32</small>
+- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+  <small>TechCrunch · 02:00</small>
+- [신설 인공지능학과 ‘가군’… 영상디자인학과는 ‘다군’](https://www.chosun.com/special/special_section/2026/12/28/YQ7G3EQY3NG3VPABYSWKB5FF5M/)
+  <small>조선일보 · 01:29</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 27일(일)에 나온 기사 9건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-27.md)
+2026년 12월 28일(월)에 나온 기사 14건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-28.md)
 
 ::: v-pre
 
-- [로봇도 자신의 '실수'를 알아차리기 시작했다](https://news.bizwatch.co.kr/article/industry/2026/12/23/0031)
-  <small>비즈워치 · 15:00</small>
-- [반도체·전자 넘어 AI·로봇으로…구미의 산업지도가 바뀐다](https://www.dailydgnews.com/news/article.html?no=273733)
-  <small>데일리대구경북뉴스 · 14:41</small>
-- [대구, 피지컬 AI 로봇산업 선점에 산학연 역량 결집](https://www.kbmaeil.com/article/20261227500515)
-  <small>경북매일 · 14:41</small>
-- [\[뉴스초점\] 구미시 2027년 산업발전 로드맵 뭘 담나…AI·로봇 생산기지로 산업지도 다시 그린다](https://www.idaegu.com/news/articleView.html?idxno=667967)
-  <small>대구일보 · 14:17</small>
-- [\[봇규가 간다\] 로봇, 씨앗을 찾아라 ⑥ \| 로봇 팔은 'A+', 로봇 다리도 'A+'\.\.\.그런데 로봇은 'F'?](https://www.hellot.net/news/article.html?no=117412)
-  <small>헬로티 · 10:30</small>
+- [서울대, 29일 故 박재흥 교수 기념 휴머노이드 심포지엄 개최](https://www.irobotnews.com/news/articleView.html?idxno=50293)
+  <small>로봇신문 · 03:07</small>
+- [美 비가시권 드론 운항 규제 개선 초읽기](https://www.irobotnews.com/news/articleView.html?idxno=50292)
+  <small>로봇신문 · 02:28</small>
+- [美 테슬라, 완전 자율주행차 ‘사이버캡’ 첫 개인 고객 인도](https://www.irobotnews.com/news/articleView.html?idxno=50291)
+  <small>로봇신문 · 02:23</small>
+- [中 애지봇, 테마파크서 로봇 101대 동시 군무 선보여](https://www.irobotnews.com/news/articleView.html?idxno=50290)
+  <small>로봇신문 · 02:19</small>
+- [中 유비테크, 산업용 휴머노이드 로봇 누적 생산 5000대 돌파](https://www.irobotnews.com/news/articleView.html?idxno=50289)
+  <small>로봇신문 · 02:08</small>
 
 :::
