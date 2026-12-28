@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 28일(월)에 나온 기사 31건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-28.md)
+2026년 12월 28일(월)에 나온 기사 66건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-28.md)
 
 ::: v-pre
 
-- ["인간의 손기술, 6분 만에 로봇의 능력으로"…UC버클리·칭화대·스탠퍼드대, ‘린리타깃’ 오픈 모델로 공개](https://www.aitimes.kr/news/articleView.html?idxno=43447)
-  <small>인공지능신문 · 11:40</small>
-- [코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과](https://www.aitimes.com/news/articleView.html?idxno=218910)
-  <small>AI타임스 · 11:39</small>
-- [구글도 '제미나이'의 암호 해독 연구 제한\.\.\.인터넷 보안 위협 대응](https://www.aitimes.com/news/articleView.html?idxno=218907)
-  <small>AI타임스 · 11:36</small>
-- [\[농어촌공사\] 2027년 인공지능 전환(AX) ‘체감 성과’](https://www.digitalorganic.net/news/articleView.html?idxno=49114)
-  <small>월간친환경 · 10:52</small>
-- [트럼프, AI 반도체 수출통제 강화법 서명 방침 철회…거부권 없이 법률 성립 허용](https://www.aitimes.kr/news/articleView.html?idxno=43446)
-  <small>인공지능신문 · 10:51</small>
+- [이해민 AI수석, "모두의 AI, 해외 서비스 대체용 아냐…핵심은 접근성"](https://www.aitimes.com/news/articleView.html?idxno=218938)
+  <small>AI타임스 · 16:36</small>
+- [이화의료아카데미 “랄프톤 개최, 의료 데이터·인공지능 융합 이끌 것” \[이화 AI 특화 공동훈련센터\]](https://www.donga.com/news/It/article/all/20261228/135277459/1)
+  <small>동아일보 · 16:23</small>
+- [경북 참외농가, 인공지능 자율재배 시대 연다](https://www.kbmaeil.com/article/20261228500609)
+  <small>경북매일 · 16:22</small>
+- [테슬라, 화면 터치로 자율주행·주차\.\.\.'탭 투 고' 실제 영상 공개](https://www.aitimes.com/news/articleView.html?idxno=218918)
+  <small>AI타임스 · 16:21</small>
+- [오픈AI, 차세대 '솔' 모델 테스트설\.\.\.기존 가격 유지 가능성](https://www.aitimes.com/news/articleView.html?idxno=218928)
+  <small>AI타임스 · 16:10</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 28일(월)에 나온 기사 33건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-28.md)
+2026년 12월 28일(월)에 나온 기사 64건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-28.md)
 
 ::: v-pre
 
-- [두산로보틱스, CES 2027서 AI 로봇 솔루션 '에이전틱 샌딩' 첫 공개](http://www.etnews.com/20261228000189)
-  <small>전자신문 · 11:04</small>
-- [두산로보틱스, 엔비디아 손잡고 ‘스스로 일하는 로봇’ 공개](http://www.hansbiz.co.kr/news/articleView.html?idxno=898684)
-  <small>한스경제 · 10:39</small>
-- [일본 로봇업체 CEO “춤 추는 중국 휴머노이드 ‘과장’…공장에 젬병”](https://news.kbs.co.kr/news/view.do?ncd=8749546)
-  <small>KBS 뉴스 · 10:36</small>
-- [네이버, 실리콘밸리 로봇 촉각 데이터 ‘오픈그래프랩스’ 프리시드 투자](https://welaunch.kr/post/welaunch/bhJAR1Q4S5JTPv0Xt8QL)
-  <small>위런치 · 10:29</small>
-- [심플랫폼, 교세라 AVX 말레이시아 공장서 AI 자율이동로봇 실증](https://www.hellot.net/news/article.html?no=117424)
-  <small>헬로티 · 10:18</small>
+- [대구시, ‘Physical AI 로봇산업 협의체’ 출범… 국가 R\&D 공동기획 본격화](http://www.mtnews.net/news/articleView.html?idxno=26954)
+  <small>기계신문 · 15:54</small>
+- [로봇이 로봇 만드는 시대\.\.\.중국, 휴머노이드 생산에 로봇 투입](https://www.aitimes.com/news/articleView.html?idxno=218934)
+  <small>AI타임스 · 15:51</small>
+- [오늘의 로봇 기업 주식 시세(2026-12-28)](https://www.irobotnews.com/news/articleView.html?idxno=50306)
+  <small>로봇신문 · 15:38</small>
+- [브릴스, 재외동포 교류 공로로 인천시장 표창…로봇 솔루션 16개국 수출](https://www.hellot.net/news/article.html?no=117438)
+  <small>헬로티 · 15:32</small>
+- [2026 로봇 명예의 전당](https://www.irobotnews.com/news/articleView.html?idxno=50307)
+  <small>로봇신문 · 15:32</small>
 
 :::
