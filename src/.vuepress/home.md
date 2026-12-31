@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2026년 12월 31일(목)에 나온 기사 70건 중 최근 5건입니다. [전체 보기](/news/ai/2026-12-31.md)
+2027년 1월 1일(금)에 나온 기사 6건 중 최근 5건입니다. [전체 보기](/news/ai/2027-01-01.md)
 
 ::: v-pre
 
-- [메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열](https://zdnet.co.kr/view/?no=20261231141357)
-  <small>지디넷코리아 · 15:33</small>
-- [강서구, 인공지능 제설 로봇 시범 도입](https://www.yna.co.kr/amp/view/PYH20261231107100013)
-  <small>연합뉴스 · 15:22</small>
-- [\[월드 이슈\] 철통 요새 짓는 AI 억만장자들…‘인공지능 재앙’ 대비하나?](https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753077)
-  <small>KBS 뉴스 · 15:20</small>
-- [\[초점\] 행안부 인공지능정부실, 올해 5725억 원 발주](https://www.comworld.co.kr/news/articleView.html?idxno=52301)
-  <small>컴퓨터월드 · 15:05</small>
-- [파루전자, CES서 우주항공·반도체·의료기기 아우르는 첨단 발열 기술 공개](https://www.aitimes.com/news/articleView.html?idxno=219024)
-  <small>AI타임스 · 15:00</small>
+- [\[2027 신년특집\] 인공지능(AI)이 바꾸는 뷰티산업의 생존과 미래](https://www.cosmorning.com/news/article.html?no=54305)
+  <small>코스모닝 · 06:02</small>
+- [\[신년사\] 배경훈 부총리 "프론티어 AI 본격 착수\.\.\.피지컬 AI 세계 1강 도전"](https://www.aitimes.com/news/articleView.html?idxno=219079)
+  <small>AI타임스 · 06:00</small>
+- [\[신년사\] 배충식 KAIST 총장 "AI 교육 혁신, 창의성·판단력 인재 양성"](https://www.aitimes.com/news/articleView.html?idxno=219040)
+  <small>AI타임스 · 06:00</small>
+- [2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다](https://www.aitimes.com/news/articleView.html?idxno=219080)
+  <small>AI타임스 · 05:45</small>
+- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+  <small>TechCrunch · 04:27</small>
 
 :::
 
 ## 로봇 뉴스
 
-2026년 12월 31일(목)에 나온 기사 29건 중 최근 5건입니다. [전체 보기](/news/robot/2026-12-31.md)
+2027년 1월 1일(금)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/robot/2027-01-01.md)
 
 ::: v-pre
 
-- [강서구, 인공지능 제설 로봇 시범 도입](https://www.yna.co.kr/amp/view/PYH20261231107100013)
-  <small>연합뉴스 · 15:22</small>
-- [Verizon Forms Robotics Business Technology Business Unit](https://www.therobotreport.com/verizon-forms-robotics-business-technology-business-unit/)
-  <small>The Robot Report · 13:58</small>
-- [현대차그룹, 로봇에 또 1조 투자하나…아틀라스 양산 채비](https://www.newspim.com/news/view/20261231000507)
-  <small>뉴스핌 · 13:37</small>
-- [푸두로보틱스, 약 1억 5000만 달러 신규 투자 유치… 기업가치 20억 달러 돌파](https://www.irobotnews.com/news/articleView.html?idxno=50366)
-  <small>로봇신문 · 12:42</small>
-- [카운터포인트리서치, "2035년 글로벌 피지컬 AI 출하량 3500만 대 돌파"](https://www.irobotnews.com/news/articleView.html?idxno=50365)
-  <small>로봇신문 · 12:39</small>
+- [Is your organization ready for robots?](https://www.therobotreport.com/is-your-organization-ready-for-robots/)
+  <small>The Robot Report · 06:28</small>
+- [새해 전문가들이 추천하는 ETF는…"로봇·보안·고배당"](https://stock.mk.co.kr/news/view/1226488)
+  <small>매일경제 마켓 · 06:15</small>
+- [로봇의 폭주?…사람 향해 발길질하고 꽃병 깼다](https://www.etnews.com/20261231000104)
+  <small>전자신문 · 06:00</small>
+- [“로봇 노동자 때문에”…현대차 노조 파업에 외신이 주목하는 이유 \[잇슈 머니\]](https://news.kbs.co.kr/news/pc/view/view.do?ncd=8613324&ref=A)
+  <small>KBS 뉴스 · 03:48</small>
+- [K휴머노이드, 美中 ‘로봇 패권’ 격파 나선다](https://www.donga.com/news/Physical%20AI/article/all/20270101/135300908/2)
+  <small>동아일보 · 01:40</small>
 
 :::
