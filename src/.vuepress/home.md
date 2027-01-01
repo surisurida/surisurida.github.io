@@ -2,38 +2,38 @@
 
 ## AI 뉴스
 
-2027년 1월 1일(금)에 나온 기사 6건 중 최근 5건입니다. [전체 보기](/news/ai/2027-01-01.md)
+2027년 1월 1일(금)에 나온 기사 25건 중 최근 5건입니다. [전체 보기](/news/ai/2027-01-01.md)
 
 ::: v-pre
 
-- [\[2027 신년특집\] 인공지능(AI)이 바꾸는 뷰티산업의 생존과 미래](https://www.cosmorning.com/news/article.html?no=54305)
-  <small>코스모닝 · 06:02</small>
-- [\[신년사\] 배경훈 부총리 "프론티어 AI 본격 착수\.\.\.피지컬 AI 세계 1강 도전"](https://www.aitimes.com/news/articleView.html?idxno=219079)
-  <small>AI타임스 · 06:00</small>
-- [\[신년사\] 배충식 KAIST 총장 "AI 교육 혁신, 창의성·판단력 인재 양성"](https://www.aitimes.com/news/articleView.html?idxno=219040)
-  <small>AI타임스 · 06:00</small>
-- [2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다](https://www.aitimes.com/news/articleView.html?idxno=219080)
-  <small>AI타임스 · 05:45</small>
-- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
-  <small>TechCrunch · 04:27</small>
+- [앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송\.\.\.건강 상담까지 포함](https://www.aitimes.com/news/articleView.html?idxno=219082)
+  <small>AI타임스 · 11:46</small>
+- ["AI 에이전트도 통신 가입자가 된다"…버라이즌 슐먼 CEO, 인공지능 전용 요금제 구상](https://www.aitimes.kr/news/articleView.html?idxno=43520)
+  <small>인공지능신문 · 11:38</small>
+- [미 FCC, 스타클라우드의 우주 데이터센터 위성 8만8000개 승인](https://www.aitimes.com/news/articleView.html?idxno=219092)
+  <small>AI타임스 · 11:35</small>
+- [엔비디아, AI 칩 연산량 점유율 63%\.\.\.구글 TPU 25%로 추격](https://www.aitimes.com/news/articleView.html?idxno=219090)
+  <small>AI타임스 · 11:24</small>
+- [국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개\.\.\.학습 GPU 시간 82분의 1](https://www.aitimes.com/news/articleView.html?idxno=219085)
+  <small>AI타임스 · 11:15</small>
 
 :::
 
 ## 로봇 뉴스
 
-2027년 1월 1일(금)에 나온 기사 5건 중 최근 5건입니다. [전체 보기](/news/robot/2027-01-01.md)
+2027년 1월 1일(금)에 나온 기사 12건 중 최근 5건입니다. [전체 보기](/news/robot/2027-01-01.md)
 
 ::: v-pre
 
-- [Is your organization ready for robots?](https://www.therobotreport.com/is-your-organization-ready-for-robots/)
-  <small>The Robot Report · 06:28</small>
-- [새해 전문가들이 추천하는 ETF는…"로봇·보안·고배당"](https://stock.mk.co.kr/news/view/1226488)
-  <small>매일경제 마켓 · 06:15</small>
-- [로봇의 폭주?…사람 향해 발길질하고 꽃병 깼다](https://www.etnews.com/20261231000104)
-  <small>전자신문 · 06:00</small>
-- [“로봇 노동자 때문에”…현대차 노조 파업에 외신이 주목하는 이유 \[잇슈 머니\]](https://news.kbs.co.kr/news/pc/view/view.do?ncd=8613324&ref=A)
-  <small>KBS 뉴스 · 03:48</small>
-- [K휴머노이드, 美中 ‘로봇 패권’ 격파 나선다](https://www.donga.com/news/Physical%20AI/article/all/20270101/135300908/2)
-  <small>동아일보 · 01:40</small>
+- [국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개\.\.\.학습 GPU 시간 82분의 1](https://www.aitimes.com/news/articleView.html?idxno=219085)
+  <small>AI타임스 · 11:15</small>
+- [의료AI는 수가, 로봇은 가격전쟁…새해 의료기기 10대 이슈](https://www.dailypharm.com/user/news/346305)
+  <small>데일리팜 · 10:22</small>
+- [축구하는 테슬라 로봇 ‘옵티머스 3세대’…‘원격조종 없다’는데, 일은 언제부터?](https://www.khan.co.kr/article/202701011018001)
+  <small>경향신문 · 10:18</small>
+- [LIG 고스트로보틱스 로봇개, 日서 피지컬 AI 입는다](https://theguru.co.kr/news/article.html?no=111769)
+  <small>더구루 · 10:00</small>
+- [\[미리보는 CES 2027\] 韓기업, 피지컬 AI·로봇 총출동…가전 넘어 산업 현장 정조준](https://theguru.co.kr/news/article.html?no=111786)
+  <small>더구루 · 09:46</small>
 
 :::
